@@ -45,68 +45,43 @@ export const machines: Machine[] = [
   // is omitted and the picker shows a letter placeholder until the gym
   // records one, following the pattern in exercise-taxonomy.md.
   { id: "decline-bench-press", name: "Decline Bench Press", category: "Chest", equipment: "Barbell", thumbnailUrl: "/machines/frames/decline_bench_press_barbell.jpg", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Decline-Bench-Press_Chest-FIX_.mp4" },
-  { id: "dumbbell-bench-press", name: "Dumbbell Bench Press", category: "Chest", equipment: "Dumbbell" },
-  { id: "cable-crossover", name: "Cable Crossover", category: "Chest", equipment: "Cable" },
   { id: "push-up", name: "Push Up", category: "Chest", equipment: "Bodyweight", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Weighted-Push-up-with-Vest-%28male%29.mp4" },
   { id: "dips", name: "Chest Dip", category: "Chest", equipment: "Bodyweight", thumbnailUrl: "/machines/frames/chest_dip.jpg", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Chest-Dip-%28male%29.mp4" },
 
-  { id: "overhead-shoulder-press", name: "Overhead Shoulder Press", category: "Shoulders", equipment: "Barbell" },
   { id: "seated-dumbbell-press", name: "Seated Dumbbell Press", category: "Shoulders", equipment: "Dumbbell", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Seated-Shoulder-Press_Shoulders-FIX2_.mp4" },
   { id: "front-raise", name: "Front Raise", category: "Shoulders", equipment: "Dumbbell", thumbnailUrl: "/machines/frames/front_raise_dumbbell.jpg", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Front-Raise_Shoulders.mp4" },
-  { id: "cable-face-pull", name: "Cable Face Pull", category: "Shoulders", equipment: "Cable" },
   { id: "arnold-press", name: "Arnold Press", category: "Shoulders", equipment: "Dumbbell", thumbnailUrl: "/machines/frames/arnold_press_dumbbell.jpg", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Arnold-Press_Shoulders.mp4" },
 
   { id: "skull-crusher", name: "Skull Crusher", category: "Triceps", equipment: "Barbell", thumbnailUrl: "/machines/frames/skull_crusher_barbell.jpg", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Lying-Triceps-Extension-Skull-Crusher-%28male%29.mp4" },
-  { id: "close-grip-bench-press", name: "Close Grip Bench Press", category: "Triceps", equipment: "Barbell" },
   { id: "tricep-kickback", name: "Tricep Kickback", category: "Triceps", equipment: "Dumbbell", thumbnailUrl: "/machines/frames/tricep_kickback_dumbbell.jpg", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Standing-Kickback-%28male%29.mp4" },
-  { id: "bench-dip", name: "Bench Dip", category: "Triceps", equipment: "Bodyweight" },
 
   { id: "barbell-row", name: "Barbell Row", category: "Back", equipment: "Barbell", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Bent-Over-Row_Back_.mp4" },
   { id: "pull-up", name: "Pull Up", category: "Back", equipment: "Bodyweight", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Pull-up_Back-FIX2_.mp4" },
   { id: "chin-up", name: "Chin Up", category: "Back", equipment: "Bodyweight", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Chin-Up-%28male%29.mp4" },
-  { id: "t-bar-row", name: "T-Bar Row", category: "Back", equipment: "Machine" },
   { id: "deadlift", name: "Deadlift", category: "Back", equipment: "Barbell", thumbnailUrl: "/machines/frames/deadlift_barbell.jpg", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Deadlift_Hips-FIX.mp4" },
 
-  { id: "barbell-shrugs", name: "Barbell Shrugs", category: "Trapezius", equipment: "Barbell" },
-  { id: "cable-shrugs", name: "Cable Shrugs", category: "Trapezius", equipment: "Cable" },
 
-  { id: "barbell-curl", name: "Barbell Curl", category: "Biceps", equipment: "Barbell" },
   { id: "preacher-curl", name: "Preacher Curl", category: "Biceps", equipment: "Barbell", thumbnailUrl: "/machines/frames/preacher_curl_barbell.jpg", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Preacher-Curl_Upper-Arms.mp4" },
   { id: "concentration-curl", name: "Concentration Curl", category: "Biceps", equipment: "Dumbbell", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Concentration-Curl_Upper-Arms-FIX_.mp4" },
-  { id: "cable-curl", name: "Cable Curl", category: "Biceps", equipment: "Cable" },
 
   { id: "back-squat", name: "Back Squat", category: "Quadriceps", equipment: "Barbell", thumbnailUrl: "/machines/frames/back_squat_barbell.jpg", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Full-Squat_Thighs-FIX_.mp4" },
   { id: "front-squat", name: "Front Squat", category: "Quadriceps", equipment: "Barbell", thumbnailUrl: "/machines/frames/front_squat_barbell.jpg", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Clean-grip-Front-Squat.mp4" },
-  { id: "walking-lunge", name: "Walking Lunge", category: "Quadriceps", equipment: "Dumbbell" },
   { id: "goblet-squat", name: "Goblet Squat", category: "Quadriceps", equipment: "Dumbbell", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Goblet-Squat_Thighs-FIX_.mp4" },
-  { id: "hack-squat", name: "Hack Squat Machine", category: "Quadriceps", equipment: "Machine" },
 
   { id: "romanian-deadlift", name: "Romanian Deadlift", category: "Hamstring", equipment: "Barbell", thumbnailUrl: "/machines/frames/romanian_deadlift_barbell.jpg", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Romanian-Deadlift_Hips-FIX_.mp4" },
-  { id: "glute-ham-raise", name: "Glute Ham Raise", category: "Hamstring", equipment: "Bodyweight" },
   { id: "hip-thrust", name: "Hip Thrust", category: "Hamstring", equipment: "Barbell", thumbnailUrl: "/machines/frames/hip_thrust_barbell.jpg", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Hip-Thrust_Hips-FIX_.mp4" },
 
   { id: "standing-calf-raise-machine", name: "Standing Calf Raise Machine", category: "Calves", equipment: "Machine", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Standing-Calf-Raise_Calf-FIX_.mp4" },
-  { id: "donkey-calf-raise", name: "Donkey Calf Raise", category: "Calves", equipment: "Machine" },
 
-  { id: "plank", name: "Plank", category: "Abs", equipment: "Bodyweight" },
   { id: "hanging-leg-raise", name: "Hanging Leg Raise", category: "Abs", equipment: "Bodyweight", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Hanging-Straight-Leg-Raise_Hips-FIX_.mp4" },
-  { id: "cable-crunch", name: "Cable Crunch", category: "Abs", equipment: "Cable" },
-  { id: "russian-twist", name: "Russian Twist", category: "Abs", equipment: "Bodyweight" },
-  { id: "ab-wheel-rollout", name: "Ab Wheel Rollout", category: "Abs", equipment: "Bodyweight" },
 
   { id: "wrist-curl", name: "Wrist Curl", category: "Forearms", equipment: "Barbell", thumbnailUrl: "/machines/frames/wrist_curl_barbell.jpg", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Wrist-Curl-%28VERSION-2%29-%28male%29.mp4" },
-  { id: "reverse-wrist-curl", name: "Reverse Wrist Curl", category: "Forearms", equipment: "Barbell" },
-  { id: "farmers-carry", name: "Farmer's Carry", category: "Forearms", equipment: "Dumbbell" },
 
   { id: "kettlebell-swing", name: "Kettlebell Swing", category: "Full Body", equipment: "Kettlebell", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Kettlebell-Swing_Hips-FIX2_.mp4" },
-  { id: "clean-and-press", name: "Clean and Press", category: "Full Body", equipment: "Barbell" },
-  { id: "burpee", name: "Burpee", category: "Full Body", equipment: "Bodyweight" },
 
-  { id: "treadmill", name: "Treadmill", category: "Cardio", equipment: "Cardio Machine" },
   { id: "stationary-bike", name: "Stationary Bike", category: "Cardio", equipment: "Cardio Machine", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Stationary-Bike-Run-%28VERSION-4%29-%28male%29.mp4" },
   { id: "elliptical", name: "Elliptical Trainer", category: "Cardio", equipment: "Cardio Machine", thumbnailUrl: "/machines/frames/elliptical_trainer.jpg", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Elliptical-Machine-Walk-%28male%29.mp4" },
   { id: "rowing-machine", name: "Rowing Machine", category: "Cardio", equipment: "Cardio Machine", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Rowing-%28with-rowing-machine%29-%28male%29.mp4" },
-  { id: "stair-climber", name: "Stair Climber", category: "Cardio", equipment: "Cardio Machine" },
 // --- Below: auto-added from recorded clip frames in frames.zip (334 exercise
 // thumbnails, one JPEG frame per clip). Names/categories/equipment were derived
 // from the clip filenames (which already followed the gym's `name_equipment.jpg`
@@ -446,31 +421,10 @@ export const machines: Machine[] = [
   { id: "sled-push", name: "Sled Push", category: "Other", equipment: "Sled", thumbnailUrl: "/machines/frames/sled_push.jpg", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Power-Sled-Push-%28male%29.mp4" },
 
 // Warmup
-  { id: "warmup-treadmill-walk", name: "Treadmill Walk", nameAr: "مشي على المشاية", category: "Warmup", subgroup: "General Warm-up", equipment: "Cardio Machine" },
-  { id: "warmup-light-jogging", name: "Light Jogging", nameAr: "جري خفيف", category: "Warmup", subgroup: "General Warm-up", equipment: "Bodyweight" },
-  { id: "warmup-cycling", name: "Cycling", nameAr: "عجلة", category: "Warmup", subgroup: "General Warm-up", equipment: "Cardio Machine" },
-  { id: "warmup-elliptical", name: "Elliptical", nameAr: "إليبتيكال", category: "Warmup", subgroup: "General Warm-up", equipment: "Cardio Machine" },
-  { id: "warmup-jumping-jacks", name: "Jumping Jacks", nameAr: "نط فتح وقفل", category: "Warmup", subgroup: "General Warm-up", equipment: "Bodyweight" },
-  { id: "warmup-high-knees", name: "High Knees", nameAr: "رفع الركب", category: "Warmup", subgroup: "General Warm-up", equipment: "Bodyweight" },
-  { id: "warmup-butt-kicks", name: "Butt Kicks", nameAr: "لمس المؤخرة بالكعب", category: "Warmup", subgroup: "General Warm-up", equipment: "Bodyweight" },
+  { id: "warmup-cycling", name: "Cycling", nameAr: "عجلة", category: "Warmup", subgroup: "General Warm-up", equipment: "Cardio Machine", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Stationary-Bike-Run-%28VERSION-4%29-%28male%29.mp4" },
+  { id: "warmup-elliptical", name: "Elliptical", nameAr: "إليبتيكال", category: "Warmup", subgroup: "General Warm-up", equipment: "Cardio Machine", thumbnailUrl: "/machines/frames/elliptical_trainer.jpg", videoUrl: "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Elliptical-Machine-Walk-%28male%29.mp4" },
 
-  { id: "warmup-bodyweight-squat", name: "Bodyweight Squat", category: "Warmup", subgroup: "Lower Body", equipment: "Bodyweight" },
-  { id: "warmup-reverse-lunge", name: "Reverse Lunge", category: "Warmup", subgroup: "Lower Body", equipment: "Bodyweight" },
-  { id: "warmup-walking-lunges", name: "Walking Lunges", category: "Warmup", subgroup: "Lower Body", equipment: "Bodyweight" },
-  { id: "warmup-leg-swings", name: "Leg Swings", category: "Warmup", subgroup: "Lower Body", equipment: "Bodyweight" },
-  { id: "warmup-hip-circles", name: "Hip Circles", category: "Warmup", subgroup: "Lower Body", equipment: "Bodyweight" },
-  { id: "warmup-glute-bridges", name: "Glute Bridges", category: "Warmup", subgroup: "Lower Body", equipment: "Bodyweight" },
-  { id: "warmup-worlds-greatest-stretch", name: "World's Greatest Stretch", category: "Warmup", subgroup: "Lower Body", equipment: "Bodyweight" },
-  { id: "warmup-cossack-squat", name: "Cossack Squat", category: "Warmup", subgroup: "Lower Body", equipment: "Bodyweight" },
 
-  { id: "warmup-arm-circles", name: "Arm Circles", category: "Warmup", subgroup: "Upper Body", equipment: "Bodyweight" },
-  { id: "warmup-shoulder-rolls", name: "Shoulder Rolls", category: "Warmup", subgroup: "Upper Body", equipment: "Bodyweight" },
-  { id: "warmup-band-pull-aparts", name: "Band Pull-Aparts", category: "Warmup", subgroup: "Upper Body", equipment: "Band" },
-  { id: "warmup-band-external-rotation", name: "Band External Rotation", category: "Warmup", subgroup: "Upper Body", equipment: "Band" },
-  { id: "warmup-scapular-push-ups", name: "Scapular Push-ups", category: "Warmup", subgroup: "Upper Body", equipment: "Bodyweight" },
-  { id: "warmup-wall-slides", name: "Wall Slides", category: "Warmup", subgroup: "Upper Body", equipment: "Bodyweight" },
-  { id: "warmup-cat-cow", name: "Cat-Cow", category: "Warmup", subgroup: "Upper Body", equipment: "Bodyweight" },
-  { id: "warmup-thoracic-rotation", name: "Thoracic Rotation", category: "Warmup", subgroup: "Upper Body", equipment: "Bodyweight" },
 
 // Imported from the exercise-media CSV (see /home/claude/import for the
 // source data + matching script) — real recorded clips not yet covered

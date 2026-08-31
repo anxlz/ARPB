@@ -7,6 +7,7 @@
     "dev:api": "python3 api/generate-pdf.py",
     "dev:api-images": "python3 api/generate-images.py",
     "dev:all": "node scripts/dev-all.mjs",
+    "import:videos": "node scripts/download-videos.mjs",
     "build": "next build",
     "start": "next start",
     "lint": "next lint"

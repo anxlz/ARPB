@@ -115,8 +115,8 @@ paths.
 
 ## Machine library
 
-`lib/machines-seed.ts` now has **409 machines**, of which **345 have real
-thumbnails**:
+`lib/machines-seed.ts` now has **363 machines** (down from 409 — see "Only
+machines with real media" below), of which **345 have real thumbnails**:
 
 - The original **22** hand-verified entries from actual recorded machine
   clips (Mohamed Fathy's program) — unchanged.
@@ -126,44 +126,49 @@ thumbnails**:
   were derived from the clip filenames, which already followed the gym's
   `name_equipment.jpg` convention — not scraped from any third-party
   database. Thumbnails live in `public/machines/frames/`.
-- **23 warm-up drills** (general warm-up, lower body, upper body), tagged
-  with `category: "Warmup"` and a `subgroup` of one of those three sections
-  — but unlike every other category, they don't show up in the regular
-  per-day machine picker at all (see the exclusion in `machine-picker.tsx`).
-  They live in the **Warmup** card instead (renamed from "Cardio & Rest" —
-  see `components/cardio-form.tsx`), since warm-up applies once per program
-  rather than per training day: an "+ Add Warmup" button opens the same
-  picker UI as a day's exercises, just filtered to subgroup instead of
-  muscle group, and selected exercises get the same editable sets/reps/
-  technique/rest row and the same grouped section-header layout — both in
-  the app and on the PDF's warm-up/schedule page, which shares its
-  per-exercise row drawing with the training-day pages via
-  `_draw_exercise_row()` in `pdf_engine.py`. Stored as
-  `cardio.warmupExercises: ExerciseEntry[]`, same shape as a day's
-  exercises. The 7 general warm-up entries also carry an optional `nameAr`
-  (Arabic display name), shown in that picker when the language toggle is
-  set to Arabic — see `machineDisplayName()` in `lib/types.ts`. None have a
-  recorded clip yet.
-- A small remainder still has no recorded clip and shows a letter
-  placeholder in the picker until the gym records one.
-- **336 machines now also have a `videoUrl`** (from a separate
-  exercise-media CSV export — 340 usable rows after dropping rows with no
-  real video: `not_found`/`skipped_no_media` statuses, and a handful of
-  rows whose "video" was actually a generic placeholder page, not real
-  footage). Matching a CSV row to an existing machine required care —
-  matching on name alone produced wrong cross-equipment matches (e.g.
-  "Shrug (Smith Machine)" landing on the existing Barbell entry), so the
-  import script matches on (name, equipment) together, and a bag-of-words
-  safety pass afterward caught reordered-name duplicates (e.g. "Calf Raise
-  - Standing" vs. the existing "Standing Calf Raise Machine") before they
-  became near-duplicate entries. Along the way it also corrected a handful
-  of existing entries that had a placeholder `equipment: "Bodyweight"`/
-  `"None"` value from the original seed (e.g. "Clean And Jerk" → Barbell,
-  "Lat Pulldown Widegrip" → Cable) — those already existed with real
-  thumbnails, they just had inaccurate equipment tags. Only **4 rows** were
-  genuinely new exercises not already in the library. Not scraped from a
-  third-party database — these are the gym's own recorded clips, uploaded
-  to their own Supabase storage.
+- **336 machines have a `videoUrl`** (from a separate exercise-media CSV
+  export — 340 usable rows after dropping rows with no real video:
+  `not_found`/`skipped_no_media` statuses, and a handful of rows whose
+  "video" was actually a generic placeholder page, not real footage).
+  Matching a CSV row to an existing machine required care — matching on
+  name alone produced wrong cross-equipment matches (e.g. "Shrug (Smith
+  Machine)" landing on the existing Barbell entry), so the import script
+  matches on (name, equipment) together, and a bag-of-words safety pass
+  afterward caught reordered-name duplicates (e.g. "Calf Raise - Standing"
+  vs. the existing "Standing Calf Raise Machine") before they became
+  near-duplicate entries. Along the way it also corrected a handful of
+  existing entries that had a placeholder `equipment: "Bodyweight"`/`"None"`
+  value from the original seed (e.g. "Clean And Jerk" → Barbell, "Lat
+  Pulldown Widegrip" → Cable). Only **4 rows** were genuinely new exercises.
+  Not scraped from a third-party database — these are the gym's own
+  recorded clips, uploaded to their own Supabase storage.
+- **Videos are still served from that Supabase CDN, not `public/`.**
+  Downloading 334 video files requires outbound network access this
+  sandbox doesn't have (`bash` gets a `403 host_not_allowed` on the CDN
+  host; `web_fetch` refuses URLs that didn't come from a search/fetch
+  result in-session, and these came from an uploaded CSV). Run
+  `npm run import:videos` once on a machine with normal internet access —
+  it downloads every unique `videoUrl` into `public/machines/videos/` and
+  rewrites `videoUrl` in both `data/machines.json` and
+  `lib/machines-seed.ts` to the local path, so the CDN is only used for
+  that one-time import. Safe to re-run (skips files it already has).
+- **Only machines with real media survive.** Any entry with neither a
+  `thumbnailUrl` nor a `videoUrl` was removed outright — 46 total,
+  including all of the placeholder-only entries this README used to
+  describe ("a small remainder still has no recorded clip") and, more
+  significantly, **21 of the 23 warm-up drills**. Before removing anything,
+  the two warm-up entries with a genuine equivalent elsewhere in the
+  library got that media copied over first — **Cycling** ← Stationary
+  Bike, **Elliptical** ← Elliptical Trainer. Everything else in Warmup
+  (Jumping Jacks, Bodyweight Squat, Cat-Cow, Band Pull-Aparts, etc.) had no
+  real match anywhere in the data — the original CSV had already flagged
+  these `skipped_no_media`, and reusing a *different* movement's thumbnail
+  (e.g. a loaded Front Squat photo for "Bodyweight Squat") would misrepresent
+  the exercise, so those were removed rather than faked. **The Warmup
+  card's "Lower Body" and "Upper Body" subgroups are now empty** — only
+  "General Warm-up" has entries (Cycling, Elliptical). If you want the
+  bodyweight/stretch warm-up drills back, they'll need real photos or clips
+  recorded, the same as any other machine without media.
 - **Hover to preview, click to watch**: any machine with a `videoUrl` shows
   an autoplaying muted loop on hover (in the picker grid and on exercise
   rows), and clicking it opens a popup with the video and exercise name —
@@ -173,6 +178,7 @@ thumbnails**:
 
 `data/machines.json` is a generated snapshot of `lib/machines-seed.ts` (id,
 name, category, equipment, thumbnailUrl) that the Python PDF function reads
+
 at request time, so it doesn't need its own copy of the TypeScript seed
 data. **Regenerate it whenever `lib/machines-seed.ts` changes** — there's no
 build-time hook wired up yet, so for now this is a manual step (a small
