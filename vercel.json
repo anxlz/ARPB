@@ -1,0 +1,12 @@
+{
+  "functions": {
+    "api/generate-pdf.py": {
+      "memory": 1024,
+      "maxDuration": 30
+    },
+    "api/generate-images.py": {
+      "memory": 1024,
+      "maxDuration": 30
+    }
+  }
+}

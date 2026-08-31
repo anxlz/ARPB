@@ -1,0 +1,818 @@
+name,slug_used,video_url,body_part,equipment,primary_muscles,secondary_muscles,status
+Arnold Press (Dumbbell),arnold_press_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Arnold-Press_Shoulders.mp4,,,,,ok
+Back Squat (Barbell),back_squat_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Full-Squat_Thighs-FIX_.mp4,,,,,ok
+Barbell Row,barbell_row,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Bent-Over-Row_Back_.mp4,,,,,ok
+Bench Press (Barbell),bench_press_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Bench-Press_Chest-FIX2_.mp4,,,,,ok
+Bench Press (Dumbbell),bench_press_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Bench-Press_Chest-FIX_.mp4,,,,,ok
+Bench Press Close Grip (Barbell),,,,,,,not_found
+Bent Over Row (Barbell),bent_over_row_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Bent-Over-Row_Back_.mp4,,,,,ok
+Bent Over Row (Dumbbell),bent_over_row_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Bent-Over-Row_Back-FIX_.mp4,,,,,ok
+Bicep Curl (Barbell),bicep_curl_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Curl.mp4,,,,,ok
+Bicep Curl (Cable),bicep_curl_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Biceps-Curl-%28SZ-bar%29_Upper-arms.mp4,,,,,ok
+Bicep Curl Seated Incline (Dumbbell),,,,,,,not_found
+Calf Raise - Seated (Machine),calf_raise_seated_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Calf-Raise-%28plate-loaded%29.mp4,,,,,ok
+Calf Raise - Standing (Machine),calf_raise_standing_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Standing-Calf-Raise_Calf-FIX_.mp4,,,,,ok
+Chest Fly (Dumbbell),chest_fly_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Fly_Chest-FIX2_.mp4,,,,,ok
+Chest Press (Machine),chest_press_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Chest-Press_Chest.mp4,,,,,ok
+Concentration Curl,concentration_curl,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Concentration-Curl_Upper-Arms-FIX_.mp4,,,,,ok
+Deadlift (Barbell),deadlift_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Deadlift_Hips-FIX.mp4,,,,,ok
+Decline Bench Press (Barbell),decline_bench_press_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Decline-Bench-Press_Chest-FIX_.mp4,,,,,ok
+Drag Curl,drag_curl,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Drag-Curl_Upper-Arms-FIX_.mp4,,,,,ok
+Dumbbell Row,dumbbell_row,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Bent-Over-Row-Single-Arm-%28on-bench%29.mp4,,,,,ok
+Front Raise (Cable),front_raise_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Front-Raise_Shoulders-FIX_.mp4,,,,,ok
+Front Raise (Dumbbell),front_raise_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Front-Raise_Shoulders.mp4,,,,,ok
+Front Squat (Barbell),front_squat_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Clean-grip-Front-Squat.mp4,,,,,ok
+Goblet Squat,goblet_squat,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Goblet-Squat_Thighs-FIX_.mp4,,,,,ok
+Hack Squat (Machine),hack_squat_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Sled-Full-Hack-Squat_Thighs_.mp4,,,,,ok
+Hammer Curl (Dumbbell),hammer_curl_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Hammer-Curl_Forearms_.mp4,,,,,ok
+Hip Adduction (Machine),hip_adduction_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Hip-Adduction_Thighs.mp4,,,,,ok
+Hip Thrust (Barbell),hip_thrust_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Hip-Thrust_Hips-FIX_.mp4,,,,,ok
+Incline Bench Press (Barbell),incline_bench_press_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Incline-Bench-Press_Chest-FIX2_.mp4,,,,,ok
+Incline Bench Press (Dumbbell),incline_bench_press_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Incline-Bench-Press_Chest-FIX2_.mp4,,,,,ok
+Inverted Row,inverted_row,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Inverted-Row_Back-FIX_.mp4,,,,,ok
+Iso-Lateral High Row (Machine),iso_lateral_high_row_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-High-Row-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Lat Pulldown (Cable),lat_pulldown_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Bar-Lateral-Pulldown_Back.mp4,,,,,ok
+Lat Pulldown (Machine),lat_pulldown_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/reverse-grip-machine-lat-pulldown_Back.mp4,,,,,ok
+Lat Pulldown Close Grip (Cable),lat_pulldown_close_grip_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Close-Grip-Front-Lat-Pulldown_Back.mp4,,,,,ok
+Lat Pulldown Single Arm (Machine),,,,,,,not_found
+Lat Pulldown Straight Arm (Cable),,,,,,,not_found
+Lateral Raise (Cable),lateral_raise_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Lateral-Raise_shoulder.mp4,,,,,ok
+Lateral Raise (Dumbbell),lateral_raise_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Standing-Bent-Arm-Lateral-raise-%28male%29_Sh.mp4,,,,,ok
+Leg Curl - Lying (Machine),leg_curl_lying_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Lying-Leg-Curl_Thighs-FIX_.mp4,,,,,ok
+Leg Curl - Seated (Machine),leg_curl_seated_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Leg-Curl_Thighs-FIX_.mp4,,,,,ok
+Leg Extension (Machine),leg_extension_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Leg-Extension_Thighs.mp4,,,,,ok
+Leg Press,leg_press,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Angled-Leg-Press-%28male%29.mp4,,,,,ok
+Lunge (Dumbbell),lunge_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Lunge_Hips-FIX2_.mp4,,,,,ok
+Military Press,military_press,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Standing-Military-Press-%28without-rack%29.mp4,,,,,ok
+Overhead Press (Barbell),overhead_press_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Standing-Shoulders-Press.mp4,,,,,ok
+Overhead Tricep Extension (Cable),overhead_tricep_extension_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Overhead-Tricep-Extension-Straight-Bar-%28male%29_Upper-Arms_.mp4,,,,,ok
+Preacher Curl (Barbell),preacher_curl_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Preacher-Curl_Upper-Arms.mp4,,,,,ok
+Preacher Curl (Dumbbell),preacher_curl_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Preacher-Curl_Upper-Arms.mp4,,,,,ok
+Pull Up,pull_up,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Pull-up_Back-FIX2_.mp4,,,,,ok
+Push Up (Bodyweight),push_up,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Weighted-Push-up-with-Vest-%28male%29.mp4,,,,,ok
+Rear Delt Fly (Dumbbell),,,,,,,skipped_no_media
+Reverse Grip Lat Pulldown (Cable),reverse_grip_lat_pulldown_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Reverse-Grip-Pulldown_Back_.mp4,,,,,ok
+Reverse Grip Tricep Pushdown (Cable),reverse_grip_tricep_pushdown_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Reverse-grip-Pushdown_Upper-Arms_.mp4,,,,,ok
+Romanian Deadlift (Barbell),romanian_deadlift_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Romanian-Deadlift_Hips-FIX_.mp4,,,,,ok
+Romanian Deadlift (Dumbbell),romanian_deadlift_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Romanian-Deadlift_Hips-FIX_.mp4,,,,,ok
+Seated Dumbbell Press,seated_dumbbell_press,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Seated-Shoulder-Press_Shoulders-FIX2_.mp4,,,,,ok
+Seated Row (Cable),,,,,,,not_found
+Seated Row (Machine),seated_row_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Row_Back.mp4,,,,,ok
+Shrug (Barbell),shrug_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Shrug_Back.mp4,,,,,ok
+Shrug (Dumbbell),shrug_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Shrug_Back-FIX_.mp4,,,,,ok
+Spider Curl (Barbell),spider_curl_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Prone-Incline-Curl-%28male%29.mp4,,,,,ok
+Tricep Dip,,,,,,,not_found
+Tricep Pushdown (Cable),tricep_pushdown_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Pushdown-%28male%29.mp4,,,,,ok
+Tricep Pushdown SZ Bar (Cable),,,,,,,not_found
+Upright Row (Barbell),upright_row_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Wide-Grip-Upright-Row_Shoulders.mp4,,,,,ok
+Zottman Curl (Dumbbell),zottman_curl_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Zottman-Curl_Upper-Arms-FIX_.mp4,,,,,ok
+90/90 Stretch,,,,,,,skipped_no_media
+Ab Scissors (Bodyweight),,,,,,,skipped_no_media
+Ab Wheel,,,,,,,skipped_no_media
+Acrobatic Gymnastics,,,,,,,skipped_no_media
+Aerobic Gymnastics,,,,,,,skipped_no_media
+Aerobics,,,,,,,skipped_no_media
+Aikido,,,,,,,skipped_no_media
+Air Bike,,,,,,,skipped_no_media
+American Football,,,,,,,skipped_no_media
+Anderson Squat,,,,,,,skipped_no_media
+Aquathlon,,,,,,,skipped_no_media
+Archer Pull Up,archer_pull_up,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Archer-Pull-up-%28male%29.mp4,,,,,ok
+Archery,,,,,,,skipped_no_media
+Around The World (Dumbbell),around_the_world,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Around-Pullover-%28male%29.mp4,,,,,ok
+Around the World Pull Up,,,,,,,skipped_no_media
+Artistic Gymnastics,,,,,,,skipped_no_media
+Atlas Stone,,,,,,,skipped_no_media
+Axle Deadlift,axle_deadlift,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Axle-Deadlift-%28male%29.mp4,,,,,ok
+Back Extension (Hyperextension),back_extension_hyperextension,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/45-degree-Hyperextension-%28arms-in-front-of-chest%29-%28male%29.mp4,,,,,ok
+Back Extension (Machine),back_extension_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Back-Extension_Waist.mp4,,,,,ok
+Back Extension (Weighted Hyperextension),back_extension_weighted_hyperextension,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Weighted-Hyperextension-%28male%29.mp4,,,,,ok
+Back Lever,back_lever,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Back-lever-%28male%29.mp4,,,,,ok
+Back Row Fixed Handle (Cable),back_row_fixed_handle_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Elevated-Row-%28male%29.mp4,,,,,ok
+Back Row Seated Chest Supported (Cable),back_row_seated_chest_supported_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Front-Seated-Row-%28male%29.mp4,,,,,ok
+Badminton,,,,,,,skipped_no_media
+Baseball,,,,,,,skipped_no_media
+Basketball,,,,,,,skipped_no_media
+Battle Ropes,battle_ropes,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Battling-Ropes-%28male%29.mp4,,,,,ok
+Bear Crawl (Bodyweight),,,,,,,skipped_no_media
+Behind Back Curl (Cable),,,,,,,skipped_no_media
+Belt Squat,belt_squat,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Belt-Squat-%28male%29.mp4,,,,,ok
+Bench Press (Cable),bench_press_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Banded-Bench-Press-%28male%29.mp4,,,,,ok
+Bench Press (Smith Machine),bench_press_smith_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Smith-Bench-Press-%28male%29.mp4,,,,,ok
+Bench Press Banded (Barbell),,,,,,,not_found
+Bench Press Pause (Barbell),,,,,,,not_found
+Bench Press Wide Grip (Barbell),bench_press_wide_grip_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Wide-Bench-Press_Chest.mp4,,,,,ok
+Bench Press with Slingshot (Barbell),,,,,,,skipped_no_media
+Bent Over Low Row (Machine),bent_over_low_row_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Bent-Over-Low-Row-%28male%29.mp4,,,,,ok
+Bent Over Neutral Grip Row Chest Supported (Machine),bent_over_neutral_grip_row_chest_supported_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Bent-Over-Neutral-Grip-Row-%28with-chest-support%29-%28male%29.mp4,,,,,ok
+Bent Over Row (Band),,,,,,,skipped_no_media
+Bent Over Row (Machine),bent_over_row_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Row-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Bent Over Row Narrow (Cable),bent_over_row_narrow_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Bent-Over-Row-%28male%29.mp4,,,,,ok
+Bent Over Row One Arm (Cable),bent_over_row_one_arm_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-One-Arm-Bent-over-Row-%28male%29.mp4,,,,,ok
+Bent Over V-Bar Row (Landmine),bent_over_v_bar_row_landmine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Bent-over-Row-with-V-bar-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Biathlon,,,,,,,skipped_no_media
+Bicep Alternate Curl (Dumbbell),,,,,,,not_found
+Bicep Curl (Band),,,,,,,not_found
+Bicep Curl (Dumbbell),bicep_curl_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Biceps-Curl-%28male%29.mp4,,,,,ok
+Bicep Curl (EZ Bar),,,,,,,not_found
+Bicep Curl (Machine),bicep_curl_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Biceps-Curl-%28male%29.mp4,,,,,ok
+Bicep Curl (Ring),,,,,,,not_found
+Bicep Curl (Smith Machine),bicep_curl_smith_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Smith-Machine-Bicep-Curl.mp4,,,,,ok
+Bicep Curl (Suspender),,,,,,,not_found
+Bicep Curl 21s,,,,,,,not_found
+Bicep Curl Close Grip (EZ Bar),bicep_curl_close_grip_ez_bar,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/EZ-Barbell-Close-grip-Curl.mp4,,,,,ok
+Bicep Curl Incline (Cable),bicep_curl_incline_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Incline-Biceps-Curl-%28male%29.mp4,,,,,ok
+Bicep Curl Reverse Grip (EZ Bar),bicep_curl_reverse_grip_ez_bar,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/EZ-Barbell-Reverse-Grip-Curl.mp4,,,,,ok
+Bicep Curl Rope (Cable),,,,,,,not_found
+Bicep Curl Single Arm (Cable),,,,,,,not_found
+Bicep Curl Standing Wide Grip (EZ Bar),bicep_curl_standing_wide_grip_ez_bar,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/EZ-Barbell-Standing-Wide-Grip-Biceps-Curl.mp4,,,,,ok
+Bicep Hammer Curl (Cable),,,,,,,not_found
+Bicep Hammer Curl Incline (Dumbbell),bicep_hammer_curl_incline_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Incline-Hammer-Curl-%28male%29.mp4,,,,,ok
+Bicep Inner Curl Incline (Cable),bicep_inner_curl_incline_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Incline-Inner-Biceps-Curl-%28male%29.mp4,,,,,ok
+Bicep Inner Curl Incline (Dumbbell),bicep_inner_curl_incline_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Incline-Inner-Biceps-Curl-%28male%29.mp4,,,,,ok
+Bicep Overhead Curl (Cable),,,,,,,not_found
+Bicep Overhead Seated Curl (Cable),bicep_overhead_seated_curl_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Seated-Overhead-Curl-%28male%29.mp4,,,,,ok
+Bicep Overhead Seated Curl SZ Bar (Cable),bicep_overhead_seated_curl_sz_bar_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Seated-Overhead-Curl-%28SZ-Bar%29-%28male%29.mp4,,,,,ok
+Bicep Seated Curl (EZ Bar),bicep_seated_curl_ez_bar,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/EZ-Barbell-Seated-Curls.mp4,,,,,ok
+Bicep Waiter Curl (Dumbbell),,,,,,,not_found
+Bicycle Crunch (Bodyweight),,,,,,,skipped_no_media
+Bicycle Crunch Raised Legs (Bodyweight),,,,,,,skipped_no_media
+Bird Dog (Bodyweight),,,,,,,skipped_no_media
+BJJ (Brazilian Jiu-Jitsu),,,,,,,skipped_no_media
+Block Pull,,,,,,,skipped_no_media
+Bowling,,,,,,,skipped_no_media
+Box Jump,,,,,,,skipped_no_media
+Box Squat (Barbell),box_squat,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Box-Squat-%28male%29.mp4,,,,,ok
+Boxing,,,,,,,skipped_no_media
+Bradford Press,,,,,,,skipped_no_media
+Breathing Pause Squat,,,,,,,skipped_no_media
+Broad Jump (Bodyweight),,,,,,,skipped_no_media
+Buffalo Bar Squat,,,,,,,skipped_no_media
+Bulgarian Split Squat (Barbell),bulgarian_split_squat_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Bulgarian-Split-Squat-Barbell.mp4,,,,,ok
+Bulgarian Split Squat (Dumbbell),bulgarian_split_squat_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Bulgarian-Split-Squat.mp4,,,,,ok
+Bulgarian Split Squat (Smith Machine),bulgarian_split_squat_smith_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Bulgarian-Split-Squat-Smith-Machine.mp4,,,,,ok
+Burpee (Bodyweight),,,,,,,skipped_no_media
+Burpee Over the Bar,,,,,,,skipped_no_media
+Bus Driver,,,,,,,skipped_no_media
+Butt Kicks (Bodyweight),,,,,,,skipped_no_media
+Calf Raise (Barbell),calf_raise_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Standing-Calf-Raise_Calves.mp4,,,,,ok
+Calf Raise (Dumbbell),calf_raise_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Standing-Calf-Raise-%28male%29.mp4,,,,,ok
+Calf Raise (Leg Press),calf_raise_leg_press,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Standing-Calf-Raise_Calf-FIX_.mp4,,,,,ok
+Calf Raise (Smith Machine),calf_raise_smith_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Smith-Calf-Raise-%28VERSION-2%29-%28male%29.mp4,,,,,ok
+Calf Raise Seated (Dumbbell),calf_raise_seated_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Seated-Calf-Raise-%28male%29.mp4,,,,,ok
+Calf Raise Single Leg,,,,,,,not_found
+Calisthenics,,,,,,,skipped_no_media
+Cambered Bar Squat,,,,,,,skipped_no_media
+Canoeing,,,,,,,skipped_no_media
+Capoeira,,,,,,,skipped_no_media
+Cat Cow,,,,,,,skipped_no_media
+Chain Bench Press,chain_bench_press,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Weighted-Chains-Bench-Press-%28male%29.mp4,,,,,ok
+Chain Squat,,,,,,,skipped_no_media
+Cheerleading,,,,,,,skipped_no_media
+Chest Dip,chest_dip,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Chest-Dip-%28male%29.mp4,,,,,ok
+Chest Floor Press (Dumbbell),,,,,,,not_found
+Chest Fly (Band),chest_fly_band,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Band-Alternate-Low-Chest-Fly-%28male%29_Chest.mp4,,,,,ok
+Chest Fly (Machine 2),chest_fly_machine_2,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Fly-%28VERSION-2%29-%28male%29.mp4,,,,,ok
+Chest Fly (Machine),chest_fly_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Fly-%28male%29.mp4,,,,,ok
+Chest Fly (Suspender),,,,,,,not_found
+Chest Press (Band),,,,,,,not_found
+Chest Press (Machine 2),chest_press_machine_2,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Chest-Press-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Chest Press (Machine 3),chest_press_machine_3,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Chest-Press-%28VERSION-3%29-%28male%29.mp4,,,,,ok
+Chest Press (Machine 4),chest_press_machine_4,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Chest-Press-%28VERSION-4%29-%28male%29.mp4,,,,,ok
+Chest Press (Machine 5),chest_press_machine_5,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Chest-Press-%28VERSION-5%29-%28male%29.mp4,,,,,ok
+Chest Press (Suspender),,,,,,,not_found
+Chest Press Lying (Machine),chest_press_lying_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Lying-Chest-Press-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Chest Press Parallel (Machine),chest_press_parallel_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Parallel-Chest-Press-%28male%29.mp4,,,,,ok
+Chest Supported Incline Row (Dumbbell),chest_supported_incline_row_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Incline-Row_Back-FIX2_.mp4,,,,,ok
+Chest Supported T-Bar Row (Machine),chest_supported_t_bar_row,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Lying-T-bar-Row-%28male%29.mp4,,,,,ok
+Chin Up,chin_up,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Chin-Up-%28male%29.mp4,,,,,ok
+Chin Up (Weighted),chin_up,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Chin-Up-%28male%29.mp4,,,,,ok
+Chin Up Assisted (Band),chin_up_assisted,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Band-Assisted-Chin-Up-%28From-Knee%29-%28male%29.mp4,,,,,ok
+Chin Up Assisted (Machine),chin_up_assisted,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Band-Assisted-Chin-Up-%28From-Knee%29-%28male%29.mp4,,,,,ok
+Chin Up Assisted Standing (Machine),chin_up_assisted_standing_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Assisted-Standing-Chin-Up-%28male%29.mp4,,,,,ok
+Chin Up Neutral Parallel Grip,,,,,,,not_found
+Circus Dumbbell,,,,,,,skipped_no_media
+Clamshell (Band),,,,,,,skipped_no_media
+Clamshell (Bodyweight),,,,,,,skipped_no_media
+Clean (Barbell),clean_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Full-Clean-%28male%29.mp4,,,,,ok
+Clean and Jerk (Barbell),clean_and_jerk,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Clean-and-Jerk-%28male%29.mp4,,,,,ok
+Climbing,,,,,,,skipped_no_media
+Commando Pull Up,commando_pull_up,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Commando-Pull-up-%28male%29.mp4,,,,,ok
+Conan Wheel,,,,,,,skipped_no_media
+Concentration Curl Reverse Grip (Dumbbell),,,,,,,not_found
+Concentration Curl Seated Close Grip (EZ Bar),concentration_curl_seated_close_grip_ez_bar,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/EZ-Bar-Seated-Close-Grip-Concentration-Curl.mp4,,,,,ok
+Core Pallof Press,,,,,,,not_found
+Cossack Squat (Barbell),cossack_squat,https://fitnotesx.com/og/en.mp4,,,,,ok
+Cossack Squat (Bodyweight),,,,,,,skipped_no_media
+Cossack Squat (Dumbbell),cossack_squat,https://fitnotesx.com/og/en.mp4,,,,,ok
+Couch Stretch,,,,,,,skipped_no_media
+Crab Walk (Bodyweight),,,,,,,skipped_no_media
+Cricket,,,,,,,skipped_no_media
+Cross Body Hammer Curl,cross_body_hammer_curl,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Cross-Body-Hammer-Curl-%28Version-2%29_Upper-Arms-FIX.mp4,,,,,ok
+Cross Body One Arm Chest Press (Band),cross_body_one_arm_chest_press_band,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Band-Cross-Body-One-Arm-Chest-Press-%28male%29.mp4,,,,,ok
+Cross-Country Skiing,,,,,,,skipped_no_media
+CrossFit Games,,,,,,,skipped_no_media
+Crossover Fly (Cable),,,,,,,not_found
+Crossover Single Arm (Cable),,,,,,,not_found
+Crunch (Bodyweight),,,,,,,skipped_no_media
+Crunch (Cable),crunch,https://fitnotesx.com/og/en.mp4,,,,,ok
+Crunch (Machine),crunch,https://fitnotesx.com/og/en.mp4,,,,,ok
+Crunch (Weighted),crunch,https://fitnotesx.com/og/en.mp4,,,,,ok
+Crunch Decline (Weighted),,,,,,,not_found
+Crunch Reverse (Bodyweight),,,,,,,not_found
+Crunch Standing (Cable),,,,,,,not_found
+Cuban Rotation (Dumbbell),,,,,,,skipped_no_media
+Curling,,,,,,,skipped_no_media
+Curtsy Lunge (Barbell),curtsy_lunge,https://fitnotesx.com/og/en.mp4,,,,,ok
+Curtsy Lunge (Bodyweight),,,,,,,skipped_no_media
+Curtsy Lunge (Dumbbell),curtsy_lunge,https://fitnotesx.com/og/en.mp4,,,,,ok
+Curtsy Lunge Goblet (Dumbbell),curtsy_lunge_goblet_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Gobelt-Curtsey-Lunge-%28male%29.mp4,,,,,ok
+Cycling,,,,,,,skipped_no_media
+Cycling (Indoor),,,,,,,skipped_no_media
+Cycling (Outdoor),,,,,,,skipped_no_media
+Dancing,,,,,,,skipped_no_media
+Darts,,,,,,,skipped_no_media
+Dead Bug (Bodyweight),,,,,,,skipped_no_media
+Dead Hang,,,,,,,skipped_no_media
+Dead Stop Deadlift,,,,,,,skipped_no_media
+Deadlift (Banded),,,,,,,skipped_no_media
+Deadlift (Smith Machine),deadlift_smith_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Smith-Deadlift-%28male%29.mp4,,,,,ok
+Deadlift Deficit (Barbell),,,,,,,not_found
+Deadlift Halting,,,,,,,skipped_no_media
+Deadlift Jefferson (Barbell),,,,,,,not_found
+Deadlift Paused (Barbell),,,,,,,not_found
+Deadlift Reeves (Barbell),,,,,,,not_found
+Deadlift Romanian Single Leg,,,,,,,not_found
+Decathlon,,,,,,,skipped_no_media
+Decline Bench Press (Dumbbell),decline_bench_press_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Decline-Bench-Press_Chest-FIX_.mp4,,,,,ok
+Decline Chest Fly (Dumbbell),decline_chest_fly_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Decline-Fly_Chest-FIX_.mp4,,,,,ok
+Decline Crunch,decline_crunch,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Weighted-decline-crunch-%28male%29.mp4,,,,,ok
+Decline Hammer Press (Dumbbell),decline_hammer_press_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Decline-Hammer-Press-%28male%29.mp4,,,,,ok
+Decline Hammer Press One Arm (Dumbbell),decline_hammer_press_one_arm_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Decline-One-Arm-Hammer-Press-%28male%29.mp4,,,,,ok
+Decline Hammer Strength Chest Press,,,,,,,skipped_no_media
+Decline Seated Wide Grip Row (Cable),decline_seated_wide_grip_row_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Decline-Seated-Wide-grip-Row-%28male%29.mp4,,,,,ok
+Decline Twist Fly (Dumbbell),decline_twist_fly_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Decline-Twist-Fly-%28male%29.mp4,,,,,ok
+Depth Jump,,,,,,,skipped_no_media
+Devils Press,,,,,,,skipped_no_media
+Dip (Ring),dip,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Triceps-Dip-%28male%29.mp4,,,,,ok
+Dip (Weighted),dip,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Triceps-Dip-%28male%29.mp4,,,,,ok
+Discus Throw,,,,,,,skipped_no_media
+Dislocate (Band),,,,,,,skipped_no_media
+Diving,,,,,,,skipped_no_media
+Donkey Kick (Bodyweight),,,,,,,skipped_no_media
+Double Kettlebell Swing,double_kettlebell_swing,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Kettlebell-Swing_Hips-FIX2_.mp4,,,,,ok
+Dragon Flag (Bodyweight),,,,,,,skipped_no_media
+Dragonfly (Bodyweight),,,,,,,skipped_no_media
+Duathlon,,,,,,,skipped_no_media
+Duck Walk (Bodyweight),,,,,,,skipped_no_media
+Eccentric Only Squat,,,,,,,skipped_no_media
+Elbow to Knee (Bodyweight),,,,,,,skipped_no_media
+Elliptical Trainer,elliptical_trainer,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Elliptical-Machine-Walk-%28male%29.mp4,,,,,ok
+External Rotation (Band),,,,,,,skipped_no_media
+External Rotation (Cable),,,,,,,not_found
+Face Pull (Band),face_pull_band,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Band-Face-Pull-%28male%29.mp4,,,,,ok
+Face Pull (Cable),,,,,,,skipped_no_media
+Face Pull (Ring),,,,,,,not_found
+Farmers Walk,farmers_walk,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Farmers-walk_Cardio-FIX_.mp4,,,,,ok
+Fat Grip Curl,,,,,,,skipped_no_media
+Fencing,,,,,,,skipped_no_media
+Field Hockey,,,,,,,skipped_no_media
+Figure Skating,,,,,,,skipped_no_media
+Fire Hydrant (Bodyweight),,,,,,,skipped_no_media
+Floor Press (Barbell),,,,,,,skipped_no_media
+Flutter Kicks (Bodyweight),,,,,,,skipped_no_media
+Fly on Exercise Ball (Dumbbell),fly_on_exercise_ball_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Fly-on-Exercise-Ball-%28male%29.mp4,,,,,ok
+Football (Soccer),,,,,,,skipped_no_media
+Frame Carry,,,,,,,skipped_no_media
+Frog Pump (Bodyweight),,,,,,,skipped_no_media
+Front Lever,,,,,,,skipped_no_media
+Front Raise (Band),,,,,,,skipped_no_media
+Front Raise (Barbell),front_raise_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Front-Raise_Shoulders.mp4,,,,,ok
+Front Raise (Plate),front_raise_plate,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Weighted-Front-Raise_Shoulders-FIX_.mp4,,,,,ok
+Front Raise Rope (Cable),front_raise_rope_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Front-Raise-%28rope-attachment%29-%28male%29.mp4,,,,,ok
+Front Squat (Cable),front_squat_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Front-Squat-with-V-bar.mp4,,,,,ok
+Front Squat (Dumbbell),front_squat_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Front-Squat.mp4,,,,,ok
+Front Squat (Safety Bar),front_squat_safety_bar,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Safety-Bar-Front-Squat.mp4,,,,,ok
+Front Squat (Smith Machine),front_squat_smith_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Smith-Front-Squat-%28Clean-Grip%29.mp4,,,,,ok
+Front Squat Pin (Barbell),front_squat_pin_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Pin-Front-Squat.mp4,,,,,ok
+Futsal,,,,,,,skipped_no_media
+GHD Sit Up,,,,,,,skipped_no_media
+Glute Bridge (Band),,,,,,,skipped_no_media
+Glute Bridge (Bodyweight),,,,,,,skipped_no_media
+Glute Bridge (Single Leg) (Bodyweight),,,,,,,skipped_no_media
+Glute Ham Raise,,,,,,,skipped_no_media
+Glute Kickback (Cable),glute_kickback_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Donkey-Kickback-%28male%29.mp4,,,,,ok
+Glute Kickback (Machine),,,,,,,skipped_no_media
+Goblet Squat (Cable),goblet_squat,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Goblet-Squat_Thighs-FIX_.mp4,,,,,ok
+Goblet Squat Elevated Heels,,,,,,,skipped_no_media
+Golf,,,,,,,skipped_no_media
+Good Morning (Band),,,,,,,skipped_no_media
+Good Morning (Barbell),good_morning_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Good-Morning_Thighs-FIX_.mp4,,,,,ok
+Gorilla Row (Kettlebell),,,,,,,skipped_no_media
+Gripper,,,,,,,skipped_no_media
+Half Kneeling Single Arm Row (Cable),half_kneeling_single_arm_row_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Half-Kneeling-Single-Arm-Row-%28male%29.mp4,,,,,ok
+Half Kneeling Single Arm Row Hand on Bench (Cable),half_kneeling_single_arm_row_hand_on_bench_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Half-Kneeling-Single-Arm-Row-%28VERSION-2%29-%28male%29.mp4,,,,,ok
+Hammer Curl (Band),,,,,,,skipped_no_media
+Hammer Curl to Press (Dumbbell),hammer_curl_to_press_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Standing-Hammer-Curl-to-Press-%28male%29.mp4,,,,,ok
+Hammer Floor Press (Dumbbell),hammer_floor_press_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Lying-on-Floor-Hammer-Press-%28male%29.mp4,,,,,ok
+Hammer Grip Pull Up,hammer_grip_pull_up,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Hammer-Grip-Pull-up-on-Dip-Cage-%28male%29.mp4,,,,,ok
+Hammer Press Lying Hands Narrow (Dumbbell),hammer_press_lying_hands_narrow_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Lying-Hammer-Press-%28VERSION-2%29-%28male%29.mp4,,,,,ok
+Hammer Press Lying Hands Wide (Dumbbell),hammer_press_lying_hands_wide_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Lying-Hammer-Press-%28male%29.mp4,,,,,ok
+Hammer Strength Row,,,,,,,skipped_no_media
+Hammer Throw,,,,,,,skipped_no_media
+Handball,,,,,,,skipped_no_media
+Hang Clean,,,,,,,skipped_no_media
+Hanging Leg Raise,hanging_leg_raise,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Hanging-Straight-Leg-Raise_Hips-FIX_.mp4,,,,,ok
+Hapkido,,,,,,,skipped_no_media
+Hatfield Squat,,,,,,,skipped_no_media
+Heel Elevated Squat,,,,,,,skipped_no_media
+Heel Taps (Bodyweight),,,,,,,skipped_no_media
+Heptathlon,,,,,,,skipped_no_media
+High Jump,,,,,,,skipped_no_media
+High Knees (Bodyweight),,,,,,,skipped_no_media
+High Row (Cable),high_row_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-High-Row-%28male%29.mp4,,,,,ok
+High Row (Machine),high_row_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-High-Row-%28plate-loaded%29-%28VERSION-2%29-%28male%29.mp4,,,,,ok
+High Row Chest Supported (Cable),high_row_chest_supported_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-High-Row-with-Chest-Support-%28male%29.mp4,,,,,ok
+High Row Neutral Grip (Machine),high_row_neutral_grip_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-High-Row-%28plate-loaded%29-%28VERSION-3%29-%28male%29.mp4,,,,,ok
+HIIT,,,,,,,skipped_no_media
+Hiking,,,,,,,skipped_no_media
+Hip Abduction (Cable),hip_abduction_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-hip-abduction-%28VERSION-2%29-%28male%29.mp4,,,,,ok
+Hip Abduction (Machine),hip_abduction_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Hip-Abduction_Hips-FIX_.mp4,,,,,ok
+Hip Adduction (Cable),hip_adduction_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Hip-Adduction_Thighs.mp4,,,,,ok
+Hip Circle,,,,,,,skipped_no_media
+Hip Thrust (Band),,,,,,,skipped_no_media
+Hip Thrust (Machine),hip_thrust_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Hip-Thrust-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Hip Thrust (Smith Machine),hip_thrust_smith_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Smith-Hip-Thrust-%28male%29.mp4,,,,,ok
+Hip Thrust Single Leg (Barbell),hip_thrust_single_leg,https://fitnotesx.com/og/en.mp4,,,,,ok
+Hip Thrust Single Leg (Bodyweight),,,,,,,skipped_no_media
+Hollow Rock (Bodyweight),,,,,,,skipped_no_media
+Horse Riding (Equestrian),,,,,,,skipped_no_media
+Human Flag (Bodyweight),,,,,,,skipped_no_media
+Hurdles,,,,,,,skipped_no_media
+Hussafell Stone Carry,,,,,,,skipped_no_media
+Hyperextension (Machine),,,,,,,not_found
+Hyperextension Reverse on Bench (Bodyweight),,,,,,,not_found
+Ice Hockey,,,,,,,skipped_no_media
+Inch Worm (Bodyweight),,,,,,,skipped_no_media
+Incline Bench Press (Smith Machine),incline_bench_press_smith_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Smith-Incline-Bench-Press-%28male%29.mp4,,,,,ok
+Incline Chest Fly (Dumbbell),incline_chest_fly_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Incline-Fly_Chest-FIX2_.mp4,,,,,ok
+Incline Hammer Press (Band),incline_hammer_press_band,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Band-Incline-Hammer-Press-%28male%29.mp4,,,,,ok
+Incline Hammer Press (Dumbbell),incline_hammer_press_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Incline-Hammer-Press-%28male%29.mp4,,,,,ok
+Incline Hammer Press (Kettlebell),incline_hammer_press_kettlebell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Kettlebell-Incline-Hammer-Press-%28male%29.mp4,,,,,ok
+Incline Hammer Press One Arm (Dumbbell),incline_hammer_press_one_arm_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Incline-One-Arm-Hammer-Press-%28male%29.mp4,,,,,ok
+Incline Hammer Strength Chest Press,incline_hammer_strength_chest_press,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Incline-Hammer-Chest-Press_Chest.mp4,,,,,ok
+Incline Row (Barbell),incline_row_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Incline-Row-%28male%29.mp4,,,,,ok
+Internal Rotation (Band),,,,,,,skipped_no_media
+Internal Rotation (Cable),,,,,,,not_found
+Ipsilateral Single Leg Stiff Leg Deadlift (Dumbbell),ipsilateral_single_leg_stiff_leg_deadlift_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Ipsilateral-Single-Leg-Stiff-Leg-Deadlift-%28male%29.mp4,,,,,ok
+Iron Cross,,,,,,,skipped_no_media
+Ironman,,,,,,,skipped_no_media
+Iso Hold Squat (Bodyweight),,,,,,,skipped_no_media
+Iso Lateral Low Row,,,,,,,skipped_no_media
+Iso Lateral Row (Machine),,,,,,,skipped_no_media
+Iso-Lateral Chest Press (Machine),iso_lateral_chest_press_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Chest-Press_Chest.mp4,,,,,ok
+Iso-Lateral High Row Single Arm (Machine),iso_lateral_high_row_single_arm_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-One-Arm-Lateral-High-Row_Back_.mp4,,,,,ok
+Jack Knife (Suspension),,,,,,,skipped_no_media
+Jackknife Sit Up (Bodyweight),,,,,,,skipped_no_media
+Javelin Throw,,,,,,,skipped_no_media
+Jefferson Squat,,,,,,,skipped_no_media
+JM Press (Barbell),jm_press_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-JM-Bench-Press-%28male%29.mp4,,,,,ok
+Jogging,,,,,,,skipped_no_media
+Judo,,,,,,,skipped_no_media
+Jump Lunge (Bodyweight),,,,,,,skipped_no_media
+Jump Rope,,,,,,,skipped_no_media
+Jump Squat (Bodyweight),,,,,,,skipped_no_media
+Jumping Jack (Bodyweight),,,,,,,skipped_no_media
+Karate,,,,,,,skipped_no_media
+Karting,,,,,,,skipped_no_media
+Kayaking,,,,,,,skipped_no_media
+Keg Carry,,,,,,,skipped_no_media
+Kettlebell Clean,,,,,,,skipped_no_media
+Kettlebell Clean and Press,,,,,,,skipped_no_media
+Kettlebell Curl,kettlebell_curl,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Kettlebell-Biceps-Curl_Upper-Arms_.mp4,,,,,ok
+Kettlebell Deadlift,kettlebell_deadlift,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Kettlebell-deadlift_Hips_.mp4,,,,,ok
+Kettlebell Front Squat,kettlebell_front_squat,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Kettlebell-Front-Squat_Thighs_.mp4,,,,,ok
+Kettlebell Goblet Squat,kettlebell_goblet_squat,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Kettlebell-Goblet-Squat_thighs.mp4,,,,,ok
+Kettlebell Halo,kettlebell_halo,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Kettlebell-Around-Head-Rotation-%28male%29.mp4,,,,,ok
+Kettlebell High Pull,,,,,,,skipped_no_media
+Kettlebell Lunge,,,,,,,skipped_no_media
+Kettlebell Press Bottoms Up,,,,,,,not_found
+Kettlebell Row,,,,,,,skipped_no_media
+Kettlebell Snatch,,,,,,,skipped_no_media
+Kettlebell Swing,kettlebell_swing,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Kettlebell-Swing_Hips-FIX2_.mp4,,,,,ok
+Kettlebell Swing Single Arm,,,,,,,not_found
+Kettlebell Windmill,kettlebell_windmill,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Kettlebell-Windmill_waist.mp4,,,,,ok
+Kickboxing,,,,,,,skipped_no_media
+Kickstand RDL,,,,,,,skipped_no_media
+Kipping Muscle Up,,,,,,,skipped_no_media
+Kipping Pull Up,,,,,,,skipped_no_media
+Knee Raise Hanging,,,,,,,skipped_no_media
+Knee Raise Parallel Bars,,,,,,,skipped_no_media
+Kneeling Pulldown (Band),kneeling_pulldown_band,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Band-kneeling-one-arm-pulldown_Back.mp4,,,,,ok
+Krav Maga,,,,,,,skipped_no_media
+Kung Fu (Wushu),,,,,,,skipped_no_media
+L-Sit Hold,,,,,,,skipped_no_media
+L-Sit Pull Up,,,,,,,skipped_no_media
+Lacrosse,,,,,,,skipped_no_media
+Landmine 180,landmine_180,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Landmine-180_waist.mp4,,,,,ok
+Landmine Press,landmine_press,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Landmine-Press-%28male%29.mp4,,,,,ok
+Landmine Row,,,,,,,skipped_no_media
+Landmine Squat,,,,,,,skipped_no_media
+Larsen Press,,,,,,,skipped_no_media
+Lat Pulldown (Band),,,,,,,skipped_no_media
+Lat Pulldown (Machine 3),lat_pulldown_machine_3,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Lateral-Pulldown-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Lat Pulldown Bent Over (Band),lat_pulldown_bent_over_band,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Band-Bent-Over-Lat-Pulldown-%28male%29.mp4,,,,,ok
+Lat Pulldown Cross (Machine 2),lat_pulldown_cross_machine_2,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Cross-Lat-Pulldown-%28VERSION-2%29-%28male%29.mp4,,,,,ok
+Lat Pulldown Cross (Machine),lat_pulldown_cross_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Cross-Lat-Pulldown-%28male%29.mp4,,,,,ok
+Lat Pulldown Crossover (Cable),,,,,,,not_found
+Lat Pulldown Full Range of Motion (Cable),,,,,,,not_found
+Lat Pulldown Incline Single Arm (Cable),lat_pulldown_incline_single_arm_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Incline-Single-Arm-Lat-Pulldown-%28male%29.mp4,,,,,ok
+Lat Pulldown Kneeling Cross Body (Band),lat_pulldown_kneeling_cross_body_band,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Resistance-Band-Kneeling-Cross-Body-Lat-Pulldown-%28male%29.mp4,,,,,ok
+Lat Pulldown Kneeling Single Arm (Cable),lat_pulldown_kneeling_single_arm_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Kneeling-One-Arm-Lat-Pulldown-%28male%29.mp4,,,,,ok
+Lat Pulldown Mag Grip (Cable),lat_pulldown_mag_grip_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Lateral-Pulldown-with-Mag-Grip-%28male%29.mp4,,,,,ok
+Lat Pulldown Narrow Neutral Grip (Cable),lat_pulldown_narrow_neutral_grip_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Neutral-Grip-Lat-Pulldown-%28male%29.mp4,,,,,ok
+Lat Pulldown on Floor Parallel Grip (Cable),,,,,,,not_found
+Lat Pulldown Parallel Grip (Cable),lat_pulldown_parallel_grip_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Twin-Handle-Parallel-Grip-Lat-Pulldown-%28male%29.mp4,,,,,ok
+Lat Pulldown Reverse Grip (Machine 2),lat_pulldown_reverse_grip_machine_2,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/reverse-grip-machine-lat-pulldown-%28male%29.mp4,,,,,ok
+Lat Pulldown Reverse Grip (Machine),lat_pulldown_reverse_grip_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Reverse-grip-Lateral-Pulldown-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Lat Pulldown Rope (Cable),lat_pulldown_rope_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Lateral-Pulldown-%28with-rope-attachment%29-%28male%29.mp4,,,,,ok
+Lat Pulldown Side Stance Straight Arm (Cable),lat_pulldown_side_stance_straight_arm_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Single-Arm-Side-Straight-Arm-Lat-Pulldown-%28male%29.mp4,,,,,ok
+Lat Pulldown Single Arm (Cable),lat_pulldown_single_arm_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-one-arm-lat-pulldown-%28male%29.mp4,,,,,ok
+Lat Pulldown Standing (Cable),lat_pulldown_standing_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Standing-Lat-Pulldown-%28male%29.mp4,,,,,ok
+Lat Pulldown V-Bar (Cable),lat_pulldown_v_bar_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Lateral-Pulldown-with-V-bar-%28male%29.mp4,,,,,ok
+Lat Pulldown Wide (Machine 2),lat_pulldown_wide_machine_2,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Wide-Lat-Pulldown-%28male%29.mp4,,,,,ok
+Lat Pulldown Wide (Machine),lat_pulldown_wide_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Lateral-Wide-Pulldown-%28male%29.mp4,,,,,ok
+Lat Pulldown Wide Single Arm (Machine),lat_pulldown_wide_single_arm_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Single-Arm-Wide-Lat-Pulldown-%28male%29.mp4,,,,,ok
+Lat Pulldown Widegrip (Cable),lat_pulldown_widegrip,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Pulldown-%28pro-lat-bar%29-%28male%29.mp4,,,,,ok
+Lateral Raise (Band),lateral_raise_band,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Band-Lateral-Raise-%28VERSION-2%29-%28male%29.mp4,,,,,ok
+Lateral Raise (Machine 2),lateral_raise_machine_2,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Lateral-Raise-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Lateral Raise (Machine),lateral_raise_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Lateral-Raise_shoulder.mp4,,,,,ok
+Lateral Raise Chest Supported (Machine),lateral_raise_chest_supported_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Lateral-Raise-with-Chest-Support-%28male%29.mp4,,,,,ok
+Lateral Raise Seated (Machine),lateral_raise_seated_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Lateral-Raise-%28VERSION-2%29-%28male%29.mp4,,,,,ok
+Lateral Raise Standing (Machine),lateral_raise_standing_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Standing-Lateral-Raise-%28male%29.mp4,,,,,ok
+Lateral Raise Standing Bent Arm (Dumbbell),lateral_raise_standing_bent_arm_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Standing-Bent-Arm-Lateral-raise-%28male%29.mp4,,,,,ok
+Lateral Step Up (Dumbbell),lateral_step_up_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Lateral-Step-up-%28male%29.mp4,,,,,ok
+Lateral Step Up (Smith Machine),lateral_step_up_smith_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Smith-Lateral-Step-Up-%28male%29.mp4,,,,,ok
+Lateral to Front Raise (Dumbbell),lateral_to_front_raise_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Lateral-to-Front-Raise-%28male%29.mp4,,,,,ok
+Lateral Walk (Band),,,,,,,skipped_no_media
+Left Hand Gripper,,,,,,,skipped_no_media
+Leg Curl (Band),,,,,,,not_found
+Leg Curl Standing (Machine),leg_curl_standing_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Standing-Single-Leg-Curl-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Leg Extension (Band),,,,,,,not_found
+Leg Press Single Leg,leg_press_single_leg,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Sled-45-degrees-One-Leg-Press_Hips-FIX_.mp4,,,,,ok
+Leg Raise Lying (Bodyweight),,,,,,,skipped_no_media
+Leg Raise Parallel Bars,,,,,,,skipped_no_media
+Legless Rope Climb,,,,,,,skipped_no_media
+Log Press,,,,,,,skipped_no_media
+Long Jump,,,,,,,skipped_no_media
+Low Fly (Cable),,,,,,,not_found
+Low Row (Suspension),,,,,,,skipped_no_media
+Low Row Plate Loaded (Machine),low_row_plate_loaded_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Low-Row-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Lu Raise (Dumbbell),,,,,,,skipped_no_media
+Lunge (Barbell),lunge_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Lunge_Thighs-FIX_.mp4,,,,,ok
+Lunge (Bodyweight),,,,,,,skipped_no_media
+Lunge Lateral (Barbell),,,,,,,not_found
+Lunge Lateral (Dumbbell),,,,,,,skipped_no_media
+Lunge Reverse (Dumbbell),,,,,,,not_found
+Lunge Walking (Barbell),,,,,,,not_found
+Lunge Walking (Dumbbell),,,,,,,not_found
+Lunge Walking Goblet (Dumbbell),,,,,,,not_found
+Lying Biceps Curl (Cable),lying_biceps_curl_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Lying-Bicep-Curl-%28male%29.mp4,,,,,ok
+Lying Knee Raise (Bodyweight),,,,,,,skipped_no_media
+Lying Row (Cambered Bar),lying_row_cambered_bar,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cambered-Bar-Lying-Row-%28male%29.mp4,,,,,ok
+Maltese,,,,,,,skipped_no_media
+Man Maker,,,,,,,skipped_no_media
+Meadows Rows (Barbell),,,,,,,skipped_no_media
+Medicine Ball Rotational Throw,,,,,,,skipped_no_media
+Medicine Ball Slam,,,,,,,skipped_no_media
+Medicine Ball Throw,,,,,,,skipped_no_media
+Military Press (Kettlebell),military_press,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Standing-Military-Press-%28without-rack%29.mp4,,,,,ok
+Military Press (Smith Machine),military_press,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Standing-Military-Press-%28without-rack%29.mp4,,,,,ok
+Military Press Seated (Squat Cage),military_press_seated_squat_cage,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Seated-Military-Press-%28inside-squat-cage%29.mp4,,,,,ok
+Military Press Sitting (Machine),military_press_sitting_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Military-Press-%28plate-loaded%29.mp4,,,,,ok
+Military Press Sitting Behind Head,military_press_sitting_behind_head,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Seated-Behind-Head-Military-Press.mp4,,,,,ok
+MMA (Mixed Martial Arts),,,,,,,skipped_no_media
+Modern Pentathlon,,,,,,,skipped_no_media
+Monster Walk,,,,,,,skipped_no_media
+Motorcycling,,,,,,,skipped_no_media
+Mountain Climber (Bodyweight),,,,,,,skipped_no_media
+Muay Thai,,,,,,,skipped_no_media
+Muscle Up,,,,,,,skipped_no_media
+Muscle Up (Ring),,,,,,,skipped_no_media
+Neck Curl,,,,,,,skipped_no_media
+Neck Extension,,,,,,,skipped_no_media
+Neck Harness,,,,,,,skipped_no_media
+Neck Lateral Flexion,,,,,,,skipped_no_media
+Neck Machine,,,,,,,skipped_no_media
+Neutral Grip Seated Row (Machine),neutral_grip_seated_row_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Neutral-Grip-Seated-Row-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Nordic Curl (Bodyweight),,,,,,,skipped_no_media
+Oblique Crunch (Bodyweight),,,,,,,skipped_no_media
+Oblique Knee Raise Hanging,oblique_knee_raise_hanging,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Hanging-Oblique-Knee-Raise-%28male%29.mp4,,,,,ok
+Oblique Twist (Cable),oblique_twist_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Twist-%28male%29.mp4,,,,,ok
+Oblique Twist Down to Up (Cable),,,,,,,skipped_no_media
+Oblique Twist Up to Down (Cable),,,,,,,not_found
+One and a Half Squat,,,,,,,skipped_no_media
+One Arm Pull Up,,,,,,,skipped_no_media
+Overhead Carry,,,,,,,skipped_no_media
+Overhead Press (Band),overhead_press_band,https://fitnotesx.com/og/en.mp4,,,,,ok
+Overhead Press (Cable),overhead_press_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Shoulder-Press.mp4,,,,,ok
+Overhead Press (Smith Machine),overhead_press_smith_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Smith-Standing-Shoulder-Press.mp4,,,,,ok
+Overhead Press (Trap Bar),overhead_press_trap_bar,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Trap-Bar-Overhead-Press.mp4,,,,,ok
+Overhead Press Alternate (Dumbbell),overhead_press_alternate_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Alternate-Shoulder-Press.mp4,,,,,ok
+Overhead Press Alternate Seated (Dumbbell),overhead_press_alternate_seated_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Seated-Alternate-Shoulder-Press.mp4,,,,,ok
+Overhead Press Behind Neck (Dumbbell),,,,,,,not_found
+Overhead Press Close Grip (Dumbbell),overhead_press_close_grip_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Standing-Close-Grip-Shoulder-Press.mp4,,,,,ok
+Overhead Press Half Kneeling (Kettlebell),overhead_press_half_kneeling_kettlebell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Kettlebell-Half-Kneeling-Shoulder-Press.mp4,,,,,ok
+Overhead Press Hammer Grip (Machine),overhead_press_hammer_grip_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Hammer-Grip-Shoulder-Press.mp4,,,,,ok
+Overhead Press Incline (Barbell),overhead_press_incline_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Incline-Shoulders-Press.mp4,,,,,ok
+Overhead Press Incline (Dumbbell),overhead_press_incline_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Incline-Shoulders-Press.mp4,,,,,ok
+Overhead Press Kneeling (Cable),overhead_press_kneeling_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Kneeling-Shoulder-Press.mp4,,,,,ok
+Overhead Press Kneeling Single Arm (Landmine),overhead_press_kneeling_single_arm_landmine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Landmine-Kneeling-One-Arm-Shoulder-Press.mp4,,,,,ok
+Overhead Press Reverse Grip (Barbell),overhead_press_reverse_grip_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Reverse-Grip-Overhead-Press.mp4,,,,,ok
+Overhead Press Reverse Seated (Machine),overhead_press_reverse_seated_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Reverse-Seated-Shoulder-Press.mp4,,,,,ok
+Overhead Press Seated (Barbell),overhead_press_seated_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Seated-Overhead-Press.mp4,,,,,ok
+Overhead Press Seated (Dumbbell),overhead_press_seated_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Seated-Shoulder-Press.mp4,,,,,ok
+Overhead Press Seated (Kettlebell),,,,,,,not_found
+Overhead Press Seated (Landmine),overhead_press_seated_landmine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Landmine-Seated-Shoulder-Press.mp4,,,,,ok
+Overhead Press Seated (Machine 2),overhead_press_seated_machine_2,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Shoulder-Press-%28plate-loaded%29-%28VERSION-2%29.mp4,,,,,ok
+Overhead Press Seated (Machine 3),overhead_press_seated_machine_3,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Shoulder-Press-%28plate-loaded%29-version-3.mp4,,,,,ok
+Overhead Press Seated (Machine),overhead_press_seated_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Shoulder-Press.mp4,,,,,ok
+Overhead Press Seated (Smith Machine),overhead_press_seated_smith_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Smith-Seated-Shoulder-Press.mp4,,,,,ok
+Overhead Press Seated Close Grip (EZ Bar),overhead_press_seated_close_grip_ez_bar,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/EZ-bar-Seated-Close-grip-Shoulder-Press.mp4,,,,,ok
+Overhead Press Seated Neutral Grip (Kettlebell),overhead_press_seated_neutral_grip_kettlebell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Kettlebell-Seated-Neutral-Grip-Shoulders-Press.mp4,,,,,ok
+Overhead Press Seated Parallel Grip (Dumbbell),overhead_press_seated_parallel_grip_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Seated-Shoulder-Press-%28parallel-grip%29.mp4,,,,,ok
+Overhead Press Seated Single Arm (Machine 2),overhead_press_seated_single_arm_machine_2,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Single-Arm-Shoulder-Press-%28plate-loaded%29.mp4,,,,,ok
+Overhead Press Seated Single Arm (Machine),overhead_press_seated_single_arm_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Single-Arm-Shoulder-Press.mp4,,,,,ok
+Overhead Press Shoulder to Shoulder (Landmine),overhead_press_shoulder_to_shoulder_landmine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Landmine-Shoulder-To-Shoulder-Press.mp4,,,,,ok
+Overhead Press Single Arm (Dumbbell),,,,,,,not_found
+Overhead Press Single Arm (Lever),overhead_press_single_arm_lever,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-One-Arm-Shoulder-Press-%28plate-loaded%29.mp4,,,,,ok
+Overhead Press to Pec Dec (Dumbbell),overhead_press_to_pec_dec_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Standing-Shoulder-Press-to-Pec-Dec.mp4,,,,,ok
+Overhead Press Viking Attachment (Landmine),overhead_press_viking_attachment_landmine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Landmine-Shoulders-Press-with-Viking-Press-Attachm.mp4,,,,,ok
+Overhead Squat,,,,,,,skipped_no_media
+Overhead Z Press (Barbell),overhead_z_press_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Z-Press-%28male%29.mp4,,,,,ok
+Overhead Z Press (Dumbbell),,,,,,,not_found
+Paddleboarding (SUP),,,,,,,skipped_no_media
+Padel,,,,,,,skipped_no_media
+Pallof Press (Band),pallof_press_band,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Resistance-Band-Horizontal-Pallof-Press_Waist_.mp4,,,,,ok
+Parkour,,,,,,,skipped_no_media
+Pause Squat,,,,,,,skipped_no_media
+Pendlay Row (Barbell),,,,,,,skipped_no_media
+Pendulum Squat,pendulum_squat,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Pendulum-Squat-%28plate-loaded%29_Thighs_.mp4,,,,,ok
+Pickleball,,,,,,,skipped_no_media
+Pigeon Stretch,,,,,,,skipped_no_media
+Pike (Suspender),,,,,,,not_found
+Pilates,,,,,,,skipped_no_media
+Pin Press,,,,,,,skipped_no_media
+Pin Squat,,,,,,,skipped_no_media
+Pinwheel Curl (Dumbbell),,,,,,,skipped_no_media
+Pistol Squat (Bodyweight),,,,,,,skipped_no_media
+Planche (Bodyweight),,,,,,,skipped_no_media
+Plank (Bodyweight),,,,,,,skipped_no_media
+Plate Curl,,,,,,,skipped_no_media
+Plate Pinch,,,,,,,skipped_no_media
+Plate Raise,,,,,,,skipped_no_media
+Plate Squeeze Press,,,,,,,skipped_no_media
+Plyo Squat (Dumbbell),plyo_squat_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Plyo-Squat-%28male%29.mp4,,,,,ok
+Pole Vault,,,,,,,skipped_no_media
+Polo,,,,,,,skipped_no_media
+Power Clean,,,,,,,skipped_no_media
+Power Snatch,,,,,,,skipped_no_media
+Preacher Curl (EZ Bar),,,,,,,not_found
+Preacher Curl (Machine 2),preacher_curl_machine_2,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Preacher-Curl-%28male%29.mp4,,,,,ok
+Preacher Curl (Machine),preacher_curl_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Preacher-Curl-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Preacher Curl Close Grip (EZ Bar),preacher_curl_close_grip_ez_bar,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/EZ-Barbell-Close-Grip-Preacher-Curl.mp4,,,,,ok
+Preacher Curl Reverse Grip (EZ Bar),preacher_curl_reverse_grip_ez_bar,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/EZ-Barbell-Reverse-grip-Preacher-Curl.mp4,,,,,ok
+Preacher Curl Standing (EZ Bar),preacher_curl_standing_ez_bar,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/EZ-Barbell-Standing-Preacher-Curl.mp4,,,,,ok
+Pronated Grip Seated Row (Machine),pronated_grip_seated_row_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Pronated-Grip-Seated-Row-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Prone I Raise,,,,,,,skipped_no_media
+Prone T Raise,,,,,,,skipped_no_media
+Prone W Raise,,,,,,,skipped_no_media
+Prone Y Raise,prone_y_raise,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Incline-Y-Raise_Shoulders_.mp4,,,,,ok
+Pull Apart (Band),,,,,,,skipped_no_media
+Pull Through (Cable),pull_through_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-pull-through_hips.mp4,,,,,ok
+Pull Up (Assisted),pull_up,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Pull-up_Back-FIX2_.mp4,,,,,ok
+Pull Up (Band),pull_up,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Pull-up_Back-FIX2_.mp4,,,,,ok
+Pull Up (Weighted),,,,,,,skipped_no_media
+Pull Up Negative,,,,,,,not_found
+Pull Up Wide Grip,,,,,,,not_found
+Pullover (Dumbbell),,,,,,,not_found
+Pullover (Machine),pullover_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Pullover-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Push Press (Barbell),push_press_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Behind-the-Back-Push-Press-%28male%29.mp4,,,,,ok
+Push Up (Band),,,,,,,skipped_no_media
+Push Up (Ring),push_up,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Weighted-Push-up-with-Vest-%28male%29.mp4,,,,,ok
+Push Up (Weighted),,,,,,,skipped_no_media
+Push Up Archer (Bodyweight),,,,,,,not_found
+Push Up Clap (Bodyweight),,,,,,,skipped_no_media
+Push Up Close (Bodyweight),,,,,,,skipped_no_media
+Push Up Decline (Bodyweight),,,,,,,not_found
+Push Up Deficit (Bodyweight),,,,,,,skipped_no_media
+Push Up Diamond (Bodyweight),,,,,,,skipped_no_media
+Push Up Handstand (Bodyweight),,,,,,,skipped_no_media
+Push Up Hindu (Bodyweight),,,,,,,skipped_no_media
+Push Up Incline (Bodyweight),,,,,,,skipped_no_media
+Push Up Iso Hold (Bodyweight),,,,,,,skipped_no_media
+Push Up One Arm (Bodyweight),,,,,,,skipped_no_media
+Push Up Pike (Bodyweight),,,,,,,not_found
+Push Up Plyo (Bodyweight),,,,,,,skipped_no_media
+Push Up Pseudo Planche (Bodyweight),,,,,,,skipped_no_media
+Push Up Scapular (Bodyweight),,,,,,,skipped_no_media
+Push Up Spiderman (Bodyweight),,,,,,,skipped_no_media
+Push Up Typewriter (Bodyweight),,,,,,,skipped_no_media
+Push Up Wide (Bodyweight),,,,,,,skipped_no_media
+Rack Carry,,,,,,,skipped_no_media
+Rack Pull,rack_pull,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Rack-Pull_Hips_.mp4,,,,,ok
+Rear Delt Fly (Cable),rear_delt_fly_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Cross-over-Revers-Fly-%28male%29.mp4,,,,,ok
+Rear Delt Fly (Machine),rear_delt_fly_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Reverse-Fly-%28male%29.mp4,,,,,ok
+Rear Delt Fly Seated (Dumbbell),rear_delt_fly_seated_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Rear-Fly-%28male%29.mp4,,,,,ok
+Rear Delt Row (Dumbbell),rear_delt_row_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Rear-Delt-Row_shoulder.mp4,,,,,ok
+Relay Racing,,,,,,,skipped_no_media
+Renegade Row (Dumbbell),renegade_row_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Renegade-Row_Back.mp4,,,,,ok
+Reverse Curl (Barbell),reverse_curl_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Reverse-Curl_Forearm.mp4,,,,,ok
+Reverse Curl (Cable),reverse_curl_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Standing-Reverse-Grip-Curl-%28Straight-bar%29-%28male%29.mp4,,,,,ok
+Reverse Curl (Dumbbell),reverse_curl_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Revers-grip-Biceps-Curl-%28male%29.mp4,,,,,ok
+Reverse Grip High Row (Machine),reverse_grip_high_row_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Reverse-Grip-High-Row-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Reverse Plank (Bodyweight),,,,,,,skipped_no_media
+Reverse T-Bar Row (Machine),reverse_t_bar_row_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Reverse-T-Bar-Row-%28male%29.mp4,,,,,ok
+Rhythmic Gymnastics,,,,,,,skipped_no_media
+Right Hand Gripper,,,,,,,skipped_no_media
+Ring Fly,,,,,,,skipped_no_media
+Ring Pull Up,,,,,,,skipped_no_media
+Ring Row,ring_row,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Ring-High-Row_Back_.mp4,,,,,ok
+Ring Support Hold,,,,,,,skipped_no_media
+Roller Skating,,,,,,,skipped_no_media
+Rope Climb,,,,,,,skipped_no_media
+Rope Straight Arm Pulldown,,,,,,,skipped_no_media
+Row Seated Chest Supported (Cable),row_seated_chest_supported_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Row-%28VERSION-2%29-%28male%29.mp4,,,,,ok
+Row Seated Chest Supported (Machine),row_seated_chest_supported_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Row-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Row Single Arm (Cable),,,,,,,skipped_no_media
+Rowing,,,,,,,skipped_no_media
+Rowing Machine,rowing_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Rowing-%28with-rowing-machine%29-%28male%29.mp4,,,,,ok
+Rugby,,,,,,,skipped_no_media
+Running,,,,,,,skipped_no_media
+Running (Outdoor),,,,,,,skipped_no_media
+Running (Treadmill),,,,,,,skipped_no_media
+Russian Twist (Bodyweight),,,,,,,skipped_no_media
+Russian Twist (Weighted),russian_twist_weighted,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Kettlebell-Russian-Twist-%28male%29.mp4,,,,,ok
+Russian Twist Legs Off Floor (Weighted),,,,,,,not_found
+Sailing,,,,,,,skipped_no_media
+Sambo,,,,,,,skipped_no_media
+Sanda (Wushu Sanda),,,,,,,skipped_no_media
+Sandbag Carry,,,,,,,skipped_no_media
+Sandbag Clean,,,,,,,skipped_no_media
+Sandbag Squat,,,,,,,skipped_no_media
+Scapular Pull Ups,,,,,,,skipped_no_media
+Scott Press (Dumbbell),scott_press,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Scott-Press-%28VERSION-2%29-%28male%29.mp4,,,,,ok
+Seated Row (Band),,,,,,,not_found
+Seated Row Bar Grip (Cable),,,,,,,not_found
+Seated Row Bar Wide Grip (Cable),,,,,,,not_found
+Seated Row Straight Back (Cable),,,,,,,not_found
+Sex,,,,,,,skipped_no_media
+Shot Put,,,,,,,skipped_no_media
+Shoulder Dislocate (Band),,,,,,,skipped_no_media
+Shoulder Press Face Down Lying (Dumbbell),shoulder_press_face_down_lying_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Face-Down-Lying-Shoulder-Press.mp4,,,,,ok
+Shrug (Cable),shrug_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Shrug_Back-FIX_.mp4,,,,,ok
+Shrug (Machine),shrug_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Shrug-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Shrug (Smith Machine),shrug_smith_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Smith-Shrug-%28male%29.mp4,,,,,ok
+Side Bend (Bodyweight),,,,,,,skipped_no_media
+Side Bend (Dumbbell),side_bend,https://fitnotesx.com/og/en.mp4,,,,,ok
+Side Plank (Bodyweight),,,,,,,skipped_no_media
+Single Leg Glute Bridge (Dumbbell),single_leg_glute_bridge_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Single-Leg-Glute-Bridge-%28male%29.mp4,,,,,ok
+Single Leg Hop (Bodyweight),,,,,,,skipped_no_media
+Sissy Squat (Bodyweight),,,,,,,skipped_no_media
+Sissy Squat (Machine),,,,,,,skipped_no_media
+Sit Up (Bodyweight),,,,,,,skipped_no_media
+Sit Up (Weighted),,,,,,,skipped_no_media
+Skateboarding,,,,,,,skipped_no_media
+Skater (Bodyweight),,,,,,,skipped_no_media
+Skating,,,,,,,skipped_no_media
+Skiing,,,,,,,skipped_no_media
+Skin the Cat,,,,,,,skipped_no_media
+Skull Crusher (Barbell),skull_crusher_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Lying-Triceps-Extension-Skull-Crusher-%28male%29.mp4,,,,,ok
+Skull Crusher (Dumbbell),skull_crusher_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Lying-Triceps-Extension-%28male%29.mp4,,,,,ok
+Skull Crusher (EZ Bar),skull_crusher_ez_bar,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/EZ-Barbell-Lying-Triceps-Extension-%28male%29.mp4,,,,,ok
+Sled Pull,,,,,,,skipped_no_media
+Sled Push,sled_push,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Power-Sled-Push-%28male%29.mp4,,,,,ok
+Snatch,,,,,,,skipped_no_media
+Snatch Grip Deadlift,,,,,,,skipped_no_media
+Snowboarding,,,,,,,skipped_no_media
+Softball,,,,,,,skipped_no_media
+Sots Press,,,,,,,skipped_no_media
+Speed Skating,,,,,,,skipped_no_media
+Spider Curl (Dumbbell),spider_curl_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Prone-Incline-Curl-%28male%29.mp4,,,,,ok
+Spider Curl (EZ Bar),spider_curl_ez_bar,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/EZ-Barbell-Spider-Curl.mp4,,,,,ok
+Spiderman (Bodyweight),,,,,,,skipped_no_media
+Spinning,,,,,,,skipped_no_media
+Split Squat (Barbell),split_squat,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Split-Squat-%28male%29.mp4,,,,,ok
+Spoto Press,,,,,,,skipped_no_media
+Sprawl (Bodyweight),,,,,,,skipped_no_media
+Sprints,,,,,,,skipped_no_media
+Squash,,,,,,,skipped_no_media
+Squat (Band),,,,,,,skipped_no_media
+Squat (Bodyweight),,,,,,,skipped_no_media
+Squat (Dumbbell),squat_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Squat_Hips_.mp4,,,,,ok
+Squat (Machine 2),squat_machine_2,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Squat-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Squat (Machine),squat_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Squat-%28plate-loaded%29-%28VERSION-2%29-%28male%29.mp4,,,,,ok
+Squat (Safety Bar),,,,,,,not_found
+Squat (Smith Machine),squat_smith_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Smith-Full-Squat-%28male%29.mp4,,,,,ok
+Squat Reverse (Machine),squat_reverse_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Reverse-Vertical-Hack-Squat-%28male%29.mp4,,,,,ok
+Squeeze Bench Press (Dumbbell),squeeze_bench_press_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Squeeze-Bench-Press-%28male%29.mp4,,,,,ok
+Staggered B Stance Squat,,,,,,,skipped_no_media
+Stair Machine (Floors),,,,,,,skipped_no_media
+Stair Stepmill (Machine),,,,,,,not_found
+Standing Row (Cable),,,,,,,not_found
+Stationary Bike,stationary_bike,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Stationary-Bike-Run-%28VERSION-4%29-%28male%29.mp4,,,,,ok
+Step Up (Barbell),step_up_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Step-up_Hips-FIX_.mp4,,,,,ok
+Step Up (Dumbbell),step_up_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Step-up_Hips_.mp4,,,,,ok
+Sternum Pull up (Gironda),,,,,,,skipped_no_media
+Stiff Leg Deadlift (Barbell),stiff_leg_deadlift_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Straight-Leg-Deadlift_Thighs.mp4,,,,,ok
+Stiff Leg Deadlift (Dumbbell),stiff_leg_deadlift_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Stiff-Leg-Deadlift_Hips.mp4,,,,,ok
+Straight Leg Raise Captains Chair,straight_leg_raise_captains_chair,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Captains-Chair-Straight-Leg-Raise-%28male%29.mp4,,,,,ok
+Suitcase Carry,,,,,,,skipped_no_media
+Sumo,,,,,,,skipped_no_media
+Sumo Deadlift (Barbell),sumo_deadlift_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Sumo-Deadlift_Hips-FIX_.mp4,,,,,ok
+Sumo Deadlift (Smith Machine),sumo_deadlift_smith_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Smith-Sumo-Deadlift-%28male%29.mp4,,,,,ok
+Sumo High Pull,,,,,,,skipped_no_media
+Sumo Romanian Deadlift (Barbell),sumo_romanian_deadlift_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Sumo-Romanian-Deadlift-%28male%29.mp4,,,,,ok
+Sumo Squat (Dumbbell),sumo_squat_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Sumo-Squat-%28male%29_Thighs_.mp4,,,,,ok
+Super Yoke,,,,,,,skipped_no_media
+Superman (Bodyweight),,,,,,,skipped_no_media
+Surfing,,,,,,,skipped_no_media
+Suspension Hamstring Curl,,,,,,,skipped_no_media
+Suspension Lunge,,,,,,,skipped_no_media
+Suspension Mountain Climber,,,,,,,skipped_no_media
+Svend Press,svend_press,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Weighted-Svend-Press_Chest-FIX_.mp4,,,,,ok
+Swimming,,,,,,,skipped_no_media
+Synchronized Swimming,,,,,,,skipped_no_media
+T Bar Row,,,,,,,skipped_no_media
+Table Tennis,,,,,,,skipped_no_media
+Taekwondo,,,,,,,skipped_no_media
+Tai Chi,,,,,,,skipped_no_media
+Tempo Squat,,,,,,,skipped_no_media
+Tennis,,,,,,,skipped_no_media
+Thoracic Rotation,,,,,,,skipped_no_media
+Thruster (Barbell),,,,,,,skipped_no_media
+Thruster (Dumbbell),thruster_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Thruster_Thighs.mp4,,,,,ok
+Tibialis Raise (Bodyweight),,,,,,,skipped_no_media
+Tire Flip,,,,,,,skipped_no_media
+Toe Touch,,,,,,,skipped_no_media
+Toes to Bar,,,,,,,skipped_no_media
+Torso Twist Rotation,,,,,,,not_found
+Touch and Go Deadlift,,,,,,,skipped_no_media
+Towel Pull Up,,,,,,,skipped_no_media
+Trampoline Gymnastics,,,,,,,skipped_no_media
+Trap Bar Deadlift,trap_bar_deadlift,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Trap-Bar-Deadlift-%28male%29.mp4,,,,,ok
+Triathlon,,,,,,,skipped_no_media
+Tricep Dip (Bar),tricep_dip_bar,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Triceps-Dip-on-High-Parallel-Bars-%28male%29.mp4,,,,,ok
+Tricep Dip (Machine 2),tricep_dip_machine_2,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Dip-%28male%29.mp4,,,,,ok
+Tricep Dip (Machine),tricep_dip_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Triceps-Dip-%28plate-loaded%29-%28male%29.mp4,,,,,ok
+Tricep Dip Assisted (Machine),,,,,,,not_found
+Tricep Dip Legs on Bench,,,,,,,not_found
+Tricep Extension (Band),,,,,,,not_found
+Tricep Extension (Dumbbell),,,,,,,not_found
+Tricep Extension (Machine),tricep_extension_machine,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Overhead-Triceps-Extension-%28male%29.mp4,,,,,ok
+Tricep Extension (Ring),,,,,,,not_found
+Tricep Extension (Suspension),,,,,,,not_found
+Tricep Extension Overhead (Barbell),,,,,,,skipped_no_media
+Tricep Kickback (Cable),tricep_kickback_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-kickback-%28male%29.mp4,,,,,ok
+Tricep Kickback (Dumbbell),tricep_kickback_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Standing-Kickback-%28male%29.mp4,,,,,ok
+Tricep Pushdown Rope (Cable),tricep_pushdown_rope_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Pushdown-%28with-rope-attachment%29-%28male%29.mp4,,,,,ok
+Tricep Pushdown Single Arm (Cable),,,,,,,not_found
+Tricep Pushdown Single Arm Rope (Cable),tricep_pushdown_single_arm_rope_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Single-Arm-Triceps-Pushdown-%28rope-attachment-%28male%29.mp4,,,,,ok
+Tricep Pushdown V Bar (Cable),tricep_pushdown_v_bar_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Triceps-Pushdown-%28V-bar-attachment%29-%28male%29.mp4,,,,,ok
+Tricep Single Arm Side Pushdown (Cable),tricep_single_arm_side_pushdown_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-One-Arm-Side-Triceps-Pushdown-%28male%29.mp4,,,,,ok
+Triple Jump,,,,,,,skipped_no_media
+Tuck Jump (Bodyweight),,,,,,,skipped_no_media
+Tumbling,,,,,,,skipped_no_media
+Turkish Get Up,,,,,,,skipped_no_media
+Twenty Rep Squat,twenty_rep_squat,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Full-Squat_Thighs-FIX_.mp4,,,,,ok
+Twisting Sit-Up Incline (Bodyweight),twisting_sit_up_incline_bodyweight,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Incline-Twisting-Sit-up-%28VERSION-2%29-%28male%29.mp4,,,,,ok
+Typewriter Pull Up,,,,,,,skipped_no_media
+Upright Row (Cable),upright_row_cable,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Upright-Row_shoulder.mp4,,,,,ok
+Upright Row (Dumbbell),upright_row_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Upright-Row_Shoulders-FIX.mp4,,,,,ok
+V Squat (Machine),,,,,,,skipped_no_media
+V Up (Bodyweight),,,,,,,skipped_no_media
+Vertical Traction (Machine),,,,,,,skipped_no_media
+Victorian (Bodyweight),,,,,,,skipped_no_media
+Volleyball,,,,,,,skipped_no_media
+Wakeboarding,,,,,,,skipped_no_media
+Walking,,,,,,,skipped_no_media
+Walking (Treadmill),walking,https://fitnotesx.com/og/en.mp4,,,,,ok
+Wall Angel,,,,,,,skipped_no_media
+Wall Ball,,,,,,,skipped_no_media
+Wall Sit (Bodyweight),,,,,,,skipped_no_media
+Wall Slide,,,,,,,skipped_no_media
+Water Polo,,,,,,,skipped_no_media
+Wing Chun,,,,,,,skipped_no_media
+World's Greatest Stretch,,,,,,,skipped_no_media
+Wrestling,,,,,,,skipped_no_media
+Wrist Curl (Barbell),wrist_curl_barbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Wrist-Curl-%28VERSION-2%29-%28male%29.mp4,,,,,ok
+Wrist Curl Reverse (Barbell),,,,,,,not_found
+Wrist Curl Reverse on Bench (Barbell),,,,,,,not_found
+Wrist Curl Single Arm (Dumbbell),,,,,,,not_found
+Wrist Roller,wrist_roller,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Wrist-Roller-%28male%29.mp4,,,,,ok
+Wushu,,,,,,,skipped_no_media
+Y Raise (Dumbbell),y_raise_dumbbell,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Bent-over-Y-Raise-%28male%29_Shoulders_.mp4,,,,,ok
+Y Raise (Suspender),,,,,,,not_found
+Yoga,,,,,,,skipped_no_media
+Yoke Walk,,,,,,,skipped_no_media
+Zercher Squat,zercher_squat,https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-full-Zercher-Squat_Thighs.mp4,,,,,ok
