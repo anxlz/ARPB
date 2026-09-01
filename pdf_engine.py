@@ -353,10 +353,22 @@ def enrich_program(program: dict, machines_by_id: dict) -> dict:
     def enrich_exercise(ex):
         m = machines_by_id.get(ex["machineId"])
         thumbnail_url = m.get("thumbnailUrl") if m else None
+        # Keep any subdirectory (e.g. "frames/elliptical_trainer.jpg",
+        # "icons/cat-cow.png") — not just the basename. thumbnailUrl is
+        # always "/machines/<...>" (see data/machines.json), and thumb_dir
+        # passed to render_program_pdf/_images is always ".../public/machines",
+        # so stripping just that fixed "/machines/" prefix gives the right
+        # path to join against thumb_dir. A bare basename() here silently
+        # dropped every thumbnail that wasn't directly in public/machines/
+        # (i.e. everything under frames/ or icons/) straight to the blank
+        # placeholder — this was a real bug, not a hypothetical one.
+        thumbnail_file = None
+        if thumbnail_url and thumbnail_url.startswith("/machines/"):
+            thumbnail_file = thumbnail_url[len("/machines/"):]
         return {
             **ex,
             "machineName": (m or {}).get("name", "Unknown machine"),
-            "thumbnailFile": os.path.basename(thumbnail_url) if thumbnail_url else None,
+            "thumbnailFile": thumbnail_file,
             "subgroup": (m or {}).get("subgroup"),
         }
 

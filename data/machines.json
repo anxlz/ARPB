@@ -2866,5 +2866,178 @@
     "category": "Quadriceps",
     "equipment": "Barbell",
     "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Full-Squat_Thighs-FIX_.mp4"
+  },
+  {
+    "id": "warmup-treadmill-walk",
+    "name": "Treadmill Walk",
+    "nameAr": "مشي على المشاية",
+    "category": "Warmup",
+    "subgroup": "General Warm-up",
+    "equipment": "Cardio Machine",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Walking-on-Treadmill-%28male%29.mp4"
+  },
+  {
+    "id": "warmup-light-jogging",
+    "name": "Light Jogging",
+    "nameAr": "جري خفيف",
+    "category": "Warmup",
+    "subgroup": "General Warm-up",
+    "equipment": "Bodyweight",
+    "thumbnailUrl": "/machines/icons/light-jogging.png"
+  },
+  {
+    "id": "warmup-jumping-jacks",
+    "name": "Jumping Jacks",
+    "nameAr": "نط فتح وقفل",
+    "category": "Warmup",
+    "subgroup": "General Warm-up",
+    "equipment": "Bodyweight",
+    "thumbnailUrl": "/machines/icons/jumping-jacks.png"
+  },
+  {
+    "id": "warmup-high-knees",
+    "name": "High Knees",
+    "nameAr": "رفع الركب",
+    "category": "Warmup",
+    "subgroup": "General Warm-up",
+    "equipment": "Bodyweight",
+    "thumbnailUrl": "/machines/icons/high-knees.png"
+  },
+  {
+    "id": "warmup-butt-kicks",
+    "name": "Butt Kicks",
+    "nameAr": "لمس المؤخرة بالكعب",
+    "category": "Warmup",
+    "subgroup": "General Warm-up",
+    "equipment": "Bodyweight",
+    "thumbnailUrl": "/machines/icons/butt-kicks.png"
+  },
+  {
+    "id": "warmup-bodyweight-squat",
+    "name": "Bodyweight Squat",
+    "category": "Warmup",
+    "subgroup": "Lower Body",
+    "equipment": "Bodyweight",
+    "thumbnailUrl": "/machines/icons/bodyweight-squat.png"
+  },
+  {
+    "id": "warmup-reverse-lunge",
+    "name": "Reverse Lunge",
+    "category": "Warmup",
+    "subgroup": "Lower Body",
+    "equipment": "Bodyweight",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Rear-Lunge-%28male%29.mp4"
+  },
+  {
+    "id": "warmup-walking-lunges",
+    "name": "Walking Lunges",
+    "category": "Warmup",
+    "subgroup": "Lower Body",
+    "equipment": "Bodyweight",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Walking-Lunge-%28male%29.mp4"
+  },
+  {
+    "id": "warmup-leg-swings",
+    "name": "Leg Swings",
+    "category": "Warmup",
+    "subgroup": "Lower Body",
+    "equipment": "Bodyweight",
+    "thumbnailUrl": "/machines/icons/leg-swings.png"
+  },
+  {
+    "id": "warmup-hip-circles",
+    "name": "Hip Circles",
+    "category": "Warmup",
+    "subgroup": "Lower Body",
+    "equipment": "Bodyweight",
+    "thumbnailUrl": "/machines/icons/hip-circles.png"
+  },
+  {
+    "id": "warmup-glute-bridges",
+    "name": "Glute Bridges",
+    "category": "Warmup",
+    "subgroup": "Lower Body",
+    "equipment": "Bodyweight",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Single-Leg-Glute-Bridge-%28male%29.mp4"
+  },
+  {
+    "id": "warmup-worlds-greatest-stretch",
+    "name": "World's Greatest Stretch",
+    "category": "Warmup",
+    "subgroup": "Lower Body",
+    "equipment": "Bodyweight",
+    "thumbnailUrl": "/machines/icons/worlds-greatest-stretch.png"
+  },
+  {
+    "id": "warmup-cossack-squat",
+    "name": "Cossack Squat",
+    "category": "Warmup",
+    "subgroup": "Lower Body",
+    "equipment": "Bodyweight",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Cossack-Squat-%28male%29.mp4"
+  },
+  {
+    "id": "warmup-arm-circles",
+    "name": "Arm Circles",
+    "category": "Warmup",
+    "subgroup": "Upper Body",
+    "equipment": "Bodyweight",
+    "thumbnailUrl": "/machines/icons/arm-circles.png"
+  },
+  {
+    "id": "warmup-shoulder-rolls",
+    "name": "Shoulder Rolls",
+    "category": "Warmup",
+    "subgroup": "Upper Body",
+    "equipment": "Bodyweight",
+    "thumbnailUrl": "/machines/icons/shoulder-rolls.png"
+  },
+  {
+    "id": "warmup-band-pull-aparts",
+    "name": "Band Pull-Aparts",
+    "category": "Warmup",
+    "subgroup": "Upper Body",
+    "equipment": "Band",
+    "thumbnailUrl": "/machines/icons/band-pull-aparts.png"
+  },
+  {
+    "id": "warmup-band-external-rotation",
+    "name": "Band External Rotation",
+    "category": "Warmup",
+    "subgroup": "Upper Body",
+    "equipment": "Band",
+    "thumbnailUrl": "/machines/icons/band-external-rotation.png"
+  },
+  {
+    "id": "warmup-scapular-push-ups",
+    "name": "Scapular Push-ups",
+    "category": "Warmup",
+    "subgroup": "Upper Body",
+    "equipment": "Bodyweight",
+    "thumbnailUrl": "/machines/icons/scapular-push-ups.png"
+  },
+  {
+    "id": "warmup-wall-slides",
+    "name": "Wall Slides",
+    "category": "Warmup",
+    "subgroup": "Upper Body",
+    "equipment": "Bodyweight",
+    "thumbnailUrl": "/machines/icons/wall-slides.png"
+  },
+  {
+    "id": "warmup-cat-cow",
+    "name": "Cat-Cow",
+    "category": "Warmup",
+    "subgroup": "Upper Body",
+    "equipment": "Bodyweight",
+    "thumbnailUrl": "/machines/icons/cat-cow.png"
+  },
+  {
+    "id": "warmup-thoracic-rotation",
+    "name": "Thoracic Rotation",
+    "category": "Warmup",
+    "subgroup": "Upper Body",
+    "equipment": "Bodyweight",
+    "thumbnailUrl": "/machines/icons/thoracic-rotation.png"
   }
 ]

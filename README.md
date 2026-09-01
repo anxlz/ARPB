@@ -115,7 +115,7 @@ paths.
 
 ## Machine library
 
-`lib/machines-seed.ts` now has **363 machines** (down from 409 — see "Only
+`lib/machines-seed.ts` now has **384 machines** — see "Only
 machines with real media" below), of which **345 have real thumbnails**:
 
 - The original **22** hand-verified entries from actual recorded machine
@@ -153,22 +153,25 @@ machines with real media" below), of which **345 have real thumbnails**:
   `lib/machines-seed.ts` to the local path, so the CDN is only used for
   that one-time import. Safe to re-run (skips files it already has).
 - **Only machines with real media survive.** Any entry with neither a
-  `thumbnailUrl` nor a `videoUrl` was removed outright — 46 total,
-  including all of the placeholder-only entries this README used to
-  describe ("a small remainder still has no recorded clip") and, more
-  significantly, **21 of the 23 warm-up drills**. Before removing anything,
-  the two warm-up entries with a genuine equivalent elsewhere in the
-  library got that media copied over first — **Cycling** ← Stationary
-  Bike, **Elliptical** ← Elliptical Trainer. Everything else in Warmup
-  (Jumping Jacks, Bodyweight Squat, Cat-Cow, Band Pull-Aparts, etc.) had no
-  real match anywhere in the data — the original CSV had already flagged
-  these `skipped_no_media`, and reusing a *different* movement's thumbnail
-  (e.g. a loaded Front Squat photo for "Bodyweight Squat") would misrepresent
-  the exercise, so those were removed rather than faked. **The Warmup
-  card's "Lower Body" and "Upper Body" subgroups are now empty** — only
-  "General Warm-up" has entries (Cycling, Elliptical). If you want the
-  bodyweight/stretch warm-up drills back, they'll need real photos or clips
-  recorded, the same as any other machine without media.
+  `thumbnailUrl` nor a `videoUrl` was removed outright — 46 total. That
+  first pass had no real equivalent for 21 of the 23 warm-up drills, so
+  those got removed too rather than faked with a mismatched photo. All 23
+  are back now (see below) — 7 have a real photo or video, 16 use an
+  original pictogram icon.
+- **All 23 warm-up drills have media again.** 7 have a real photo and/or
+  video — Treadmill Walk, Cycling, Elliptical, Reverse Lunge, Walking
+  Lunges, Glute Bridges, and Cossack Squat. For the remaining 16
+  (Jumping Jacks, Bodyweight Squat, Cat-Cow, Band Pull-Aparts, etc.), no
+  real photo/video exists anywhere in the data — the original CSV had
+  already flagged these `skipped_no_media`. Rather than reuse a
+  *different* movement's photo (misleading — e.g. a loaded Front Squat
+  for "Bodyweight Squat") or scrape unlicensed stock photos into the
+  codebase (a real copyright/licensing risk for a commercial app), each
+  got an original black-and-white stick-figure pictogram instead, drawn to
+  match the app's existing monochrome style — see `public/machines/icons/`
+  and the generator at `/home/claude/icons/generate.py` (sandbox-local; not
+  part of the repo). All three subgroups (General Warm-up, Lower Body,
+  Upper Body) now have their full original exercise list.
 - **Hover to preview, click to watch**: any machine with a `videoUrl` shows
   an autoplaying muted loop on hover (in the picker grid and on exercise
   rows), and clicking it opens a popup with the video and exercise name —
@@ -210,6 +213,20 @@ the Warmup entries were first added here; both files are back in sync now
   functions in the first place.
 - **No auth yet** — single-tenant, anyone who can reach the app can use it.
   Fine for an internal v1, not for anything public.
+- **Thumbnail path bug (found and fixed):** `enrich_program` used to
+  compute `thumbnailFile` as `os.path.basename(thumbnailUrl)`, which drops
+  any subdirectory. Since only the original 22 hand-verified machines live
+  directly in `public/machines/` — everything else is under `frames/` or
+  `icons/` — this silently sent every one of those (300+ machines) to the
+  blank-placeholder fallback in the PDF/images output, even though the
+  exact same thumbnail displays fine in the web app (which uses
+  `thumbnailUrl` directly, unaffected). It went unnoticed because every
+  PDF test in this project so far happened to use a Chest-category
+  exercise from that original 22. Fixed by stripping the fixed
+  `/machines/` prefix instead of taking the basename, so `frames/...` and
+  `icons/...` are preserved. Verified by re-rendering with an `icons/`
+  warm-up entry and a `frames/` machine (Elliptical) in the same PDF and
+  visually confirming both show their real image.
 - The black-and-white theme lives in two places that need to stay in sync
   if it changes: `tailwind.config.ts` / `app/globals.css` (web UI, HSL
   tokens) and the grayscale RGB constants at the top of `pdf_engine.py`
