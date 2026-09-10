@@ -4,28 +4,32 @@
     "name": "Flat Bench Press",
     "category": "Chest",
     "equipment": "Barbell",
-    "thumbnailUrl": "/machines/Flat bench press.jpg"
+    "thumbnailUrl": "/machines/Flat bench press.jpg",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Bench-Press_Chest-FIX2_.mp4"
   },
   {
     "id": "inclined-bench-press",
     "name": "Inclined Bench Press",
     "category": "Chest",
     "equipment": "Barbell",
-    "thumbnailUrl": "/machines/Inclined bench press.jpg"
+    "thumbnailUrl": "/machines/Inclined bench press.jpg",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Barbell-Incline-Bench-Press_Chest-FIX2_.mp4"
   },
   {
     "id": "machine-chest-flies",
     "name": "Machine Chest Flies",
     "category": "Chest",
     "equipment": "Machine",
-    "thumbnailUrl": "/machines/Machine chest flies.jpg"
+    "thumbnailUrl": "/machines/Machine chest flies.jpg",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Fly-%28male%29.mp4"
   },
   {
     "id": "dumbbell-lateral-raise",
     "name": "Dumbbell Lateral Raise",
     "category": "Shoulders",
     "equipment": "Dumbbell",
-    "thumbnailUrl": "/machines/Dumbbell lateral raise.jpg"
+    "thumbnailUrl": "/machines/Dumbbell lateral raise.jpg",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Standing-Bent-Arm-Lateral-raise-%28male%29_Sh.mp4"
   },
   {
     "id": "machine-press",
@@ -39,7 +43,8 @@
     "name": "Machine Rear-Deltoid Fly",
     "category": "Shoulders",
     "equipment": "Machine",
-    "thumbnailUrl": "/machines/Machine rear-deltold fly.jpg"
+    "thumbnailUrl": "/machines/Machine rear-deltold fly.jpg",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Reverse-Fly-%28male%29.mp4"
   },
   {
     "id": "overhead-rope",
@@ -53,7 +58,8 @@
     "name": "Machine Pushdown",
     "category": "Triceps",
     "equipment": "Cable",
-    "thumbnailUrl": "/machines/Machine pushdown.jpg"
+    "thumbnailUrl": "/machines/Machine pushdown.jpg",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Pushdown-%28male%29.mp4"
   },
   {
     "id": "wide-grip-seated-row",
@@ -67,28 +73,32 @@
     "name": "Lat Pulldown",
     "category": "Back",
     "equipment": "Cable",
-    "thumbnailUrl": "/machines/Lat pulldown.jpg"
+    "thumbnailUrl": "/machines/Lat pulldown.jpg",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Cable-Bar-Lateral-Pulldown_Back.mp4"
   },
   {
     "id": "single-arm-dumbbell-row",
     "name": "Single Arm Dumbbell Row",
     "category": "Back",
     "equipment": "Dumbbell",
-    "thumbnailUrl": "/machines/Single arm dumbbell row.jpg"
+    "thumbnailUrl": "/machines/Single arm dumbbell row.jpg",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Bent-Over-Row-Single-Arm-%28on-bench%29.mp4"
   },
   {
     "id": "back-extension",
     "name": "Back Extension",
     "category": "Back",
     "equipment": "Machine",
-    "thumbnailUrl": "/machines/Back extension.jpg"
+    "thumbnailUrl": "/machines/Back extension.jpg",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Back-Extension_Waist.mp4"
   },
   {
     "id": "dumbbell-shrugs",
     "name": "Dumbbell Shrugs",
     "category": "Trapezius",
     "equipment": "Dumbbell",
-    "thumbnailUrl": "/machines/Dumbbell shrugs.jpg"
+    "thumbnailUrl": "/machines/Dumbbell shrugs.jpg",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Shrug_Back-FIX_.mp4"
   },
   {
     "id": "machine-curl",
@@ -102,14 +112,16 @@
     "name": "Hummer Curl",
     "category": "Biceps",
     "equipment": "Dumbbell",
-    "thumbnailUrl": "/machines/Hummer curl.jpg"
+    "thumbnailUrl": "/machines/Hummer curl.jpg",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Dumbbell-Hammer-Curl_Forearms_.mp4"
   },
   {
     "id": "leg-press-machine",
     "name": "Leg Press Machine",
     "category": "Quadriceps",
     "equipment": "Machine",
-    "thumbnailUrl": "/machines/Leg press machine.jpg"
+    "thumbnailUrl": "/machines/Leg press machine.jpg",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Angled-Leg-Press-%28male%29.mp4"
   },
   {
     "id": "leg-extension-machine",
@@ -131,28 +143,32 @@
     "name": "Hip Abduction Machine",
     "category": "Hamstring",
     "equipment": "Machine",
-    "thumbnailUrl": "/machines/Hip abduction.jpg"
+    "thumbnailUrl": "/machines/Hip abduction.jpg",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Hip-Abduction_Hips-FIX_.mp4"
   },
   {
     "id": "hip-adduction",
     "name": "Hip Adduction Machine",
     "category": "Hamstring",
     "equipment": "Machine",
-    "thumbnailUrl": "/machines/Hip adduction.jpg"
+    "thumbnailUrl": "/machines/Hip adduction.jpg",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Hip-Adduction_Thighs.mp4"
   },
   {
     "id": "standing-calve-raise-smith",
     "name": "Standing Calve Raise (Smith Machine)",
     "category": "Calves",
     "equipment": "Smith Machine",
-    "thumbnailUrl": "/machines/Standing calve raises smith.jpg"
+    "thumbnailUrl": "/machines/Standing calve raises smith.jpg",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Smith-Calf-Raise-%28VERSION-2%29-%28male%29.mp4"
   },
   {
     "id": "seated-calve-raise",
     "name": "Seated Calve Raise",
     "category": "Calves",
     "equipment": "Machine",
-    "thumbnailUrl": "/machines/Seated calve raise.jpg"
+    "thumbnailUrl": "/machines/Seated calve raise.jpg",
+    "videoUrl": "https://yqgsxvmtwuyyffmgbcpv.supabase.co/storage/v1/object/public/exercise-media/videos/Lever-Seated-Calf-Raise-%28plate-loaded%29.mp4"
   },
   {
     "id": "decline-bench-press",
@@ -2870,7 +2886,7 @@
   {
     "id": "warmup-treadmill-walk",
     "name": "Treadmill Walk",
-    "nameAr": "مشي على المشاية",
+    "nameAr": "\u0645\u0634\u064a \u0639\u0644\u0649 \u0627\u0644\u0645\u0634\u0627\u064a\u0629",
     "category": "Warmup",
     "subgroup": "General Warm-up",
     "equipment": "Cardio Machine",
@@ -2879,7 +2895,7 @@
   {
     "id": "warmup-light-jogging",
     "name": "Light Jogging",
-    "nameAr": "جري خفيف",
+    "nameAr": "\u062c\u0631\u064a \u062e\u0641\u064a\u0641",
     "category": "Warmup",
     "subgroup": "General Warm-up",
     "equipment": "Bodyweight",
@@ -2888,7 +2904,7 @@
   {
     "id": "warmup-jumping-jacks",
     "name": "Jumping Jacks",
-    "nameAr": "نط فتح وقفل",
+    "nameAr": "\u0646\u0637 \u0641\u062a\u062d \u0648\u0642\u0641\u0644",
     "category": "Warmup",
     "subgroup": "General Warm-up",
     "equipment": "Bodyweight",
@@ -2897,7 +2913,7 @@
   {
     "id": "warmup-high-knees",
     "name": "High Knees",
-    "nameAr": "رفع الركب",
+    "nameAr": "\u0631\u0641\u0639 \u0627\u0644\u0631\u0643\u0628",
     "category": "Warmup",
     "subgroup": "General Warm-up",
     "equipment": "Bodyweight",
@@ -2906,7 +2922,7 @@
   {
     "id": "warmup-butt-kicks",
     "name": "Butt Kicks",
-    "nameAr": "لمس المؤخرة بالكعب",
+    "nameAr": "\u0644\u0645\u0633 \u0627\u0644\u0645\u0624\u062e\u0631\u0629 \u0628\u0627\u0644\u0643\u0639\u0628",
     "category": "Warmup",
     "subgroup": "General Warm-up",
     "equipment": "Bodyweight",

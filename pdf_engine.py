@@ -13,8 +13,12 @@ keep the two in sync if the design changes.
 
 from __future__ import annotations
 
+import contextlib
 import os
 import re
+import tempfile
+import urllib.error
+import urllib.request
 from io import BytesIO
 
 from PIL import Image, ImageDraw, ImageFont
@@ -74,6 +78,10 @@ FOOT_H = 100
 
 
 def square_thumb(path, size):
+    """Raises on a bad/corrupt file — callers are expected to catch this and
+    fall back to blank_thumb(); it deliberately doesn't swallow errors
+    itself so a caller that *can* still tell the difference (e.g. to log
+    which exercise's thumbnail failed) is able to."""
     im = Image.open(path).convert("RGB")
     w, h = im.size
     s = min(w, h)
@@ -91,6 +99,56 @@ def blank_thumb(size):
     d = ImageDraw.Draw(out)
     d.rounded_rectangle([0, 0, size, size], radius=22, fill=(64, 64, 64, 255))
     return out
+
+
+# How long to wait on a single remote thumbnail before giving up on it and
+# falling back to the placeholder — generous enough for a normal CDN
+# response, short enough that one dead link can't stall an entire
+# multi-page PDF/image batch.
+_REMOTE_THUMB_TIMEOUT_SECONDS = 6
+
+
+def _download_remote_thumbnail(url: str) -> str | None:
+    """Downloads a remote (http/https) exercise thumbnail to a temp file and
+    verifies it's actually a decodable image before handing the path back.
+
+    Returns the temp file path on success, or None on *any* failure — bad
+    HTTP status, network timeout, DNS failure, or bytes that Pillow can't
+    decode as an image. This function never raises: a single broken/renamed
+    CDN file must not crash PDF or image generation for the rest of the
+    program, it should just fall back to the blank placeholder for that one
+    row (see _draw_exercise_row). The caller is responsible for deleting
+    the returned temp file once it's done reading from it.
+    """
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "gymapp-pdf-engine/1.0"})
+        with urllib.request.urlopen(req, timeout=_REMOTE_THUMB_TIMEOUT_SECONDS) as resp:
+            if resp.status != 200:
+                return None
+            data = resp.read()
+    except (urllib.error.URLError, urllib.error.HTTPError, TimeoutError, OSError, ValueError):
+        return None
+
+    if not data:
+        return None
+
+    suffix = os.path.splitext(url.split("?")[0])[1] or ".img"
+    fd, tmp_path = tempfile.mkstemp(prefix="gymapp-thumb-", suffix=suffix)
+    try:
+        with os.fdopen(fd, "wb") as f:
+            f.write(data)
+        # Validate before handing back: Image.verify() confirms the bytes
+        # actually decode as an image (catches truncated downloads, HTML
+        # error pages served with a 200, etc.) without fully decoding pixel
+        # data twice. verify() also leaves the file handle unusable
+        # afterwards, so this is a throwaway check, not the real open.
+        with Image.open(tmp_path) as check:
+            check.verify()
+    except Exception:
+        with contextlib.suppress(OSError):
+            os.remove(tmp_path)
+        return None
+    return tmp_path
 
 
 def _text_w(draw, text, fnt):
@@ -137,8 +195,29 @@ def _draw_exercise_row(draw, img, y, ex, thumb_dir, row_bg):
     draw.rectangle([0, y, W, y + ROW_H], fill=row_bg)
 
     thumb_file = ex.get("thumbnailFile")
+    thumb_url = ex.get("thumbnailUrl")
     thumb_path = os.path.join(thumb_dir, thumb_file) if thumb_file else None
-    thumb = square_thumb(thumb_path, THUMB) if thumb_path and os.path.exists(thumb_path) else blank_thumb(THUMB)
+    remote_tmp_path = None
+    if not (thumb_path and os.path.exists(thumb_path)) and thumb_url and thumb_url.startswith(("http://", "https://")):
+        # No local copy — this is a remote (e.g. Supabase-hosted) thumbnail,
+        # so download+validate it into a temp file. `_download_remote_thumbnail`
+        # already returns None instead of raising on any failure.
+        remote_tmp_path = _download_remote_thumbnail(thumb_url)
+        thumb_path = remote_tmp_path
+
+    thumb = blank_thumb(THUMB)
+    if thumb_path and os.path.exists(thumb_path):
+        try:
+            thumb = square_thumb(thumb_path, THUMB)
+        except Exception:
+            # Downloaded/validated fine but somehow still failed to decode
+            # for cropping/resizing (or a local file on disk got corrupted)
+            # — fall back to the placeholder rather than crash the page.
+            thumb = blank_thumb(THUMB)
+    if remote_tmp_path:
+        with contextlib.suppress(OSError):
+            os.remove(remote_tmp_path)
+
     ty = y + (ROW_H - THUMB) // 2
     img.paste(thumb, (PAD, ty), thumb)
 
@@ -369,6 +448,11 @@ def enrich_program(program: dict, machines_by_id: dict) -> dict:
             **ex,
             "machineName": (m or {}).get("name", "Unknown machine"),
             "thumbnailFile": thumbnail_file,
+            # Passed through raw (in addition to thumbnailFile above) so
+            # _draw_exercise_row can fall back to downloading it when it's a
+            # remote http(s) URL rather than a local "/machines/..." path —
+            # see _download_remote_thumbnail.
+            "thumbnailUrl": thumbnail_url,
             "subgroup": (m or {}).get("subgroup"),
         }
 

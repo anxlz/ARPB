@@ -1,5 +1,23 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  // Every `thumbnailUrl` in the current machine library is a local
+  // `/machines/...` path, so `next/image` doesn't strictly need this today
+  // — but exercise images are otherwise served from this gym's Supabase
+  // storage bucket (see the exercise-media CSV import in lib/machines-seed.ts
+  // videoUrl values), so a future thumbnailUrl pointing at that same host
+  // needs to be allowed here or Next's image optimizer will reject it at
+  // request time. Scoped to exactly this bucket's path, not the whole
+  // Supabase domain space, and additive — it doesn't touch/replace any
+  // other image domain config.
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "yqgsxvmtwuyyffmgbcpv.supabase.co",
+        pathname: "/storage/v1/object/public/exercise-media/**",
+      },
+    ],
+  },
   // `api/generate-pdf.py` and `api/generate-images.py` are standalone
   // Vercel Python Functions (see vercel.json). In production, Vercel's own
   // router serves each directly at its path *before* the Next.js app is
